@@ -8,7 +8,7 @@ Find a lab to run an experiment, from inside an AI assistant. [Labweave](https:/
 | --- | --- | --- |
 | `find_commercial_labs` | Contract research labs (CROs) by kind of work and place, with the services, prices, turnaround times and quality standards each prints on its own site | Which CROs run patch clamp studies in Europe? |
 | `compare_lab_prices` | What university, institute and commercial labs publish as prices for one kind of experiment | What does bulk RNA-seq cost per sample for an outside lab? |
-| `find_research_groups` | Labs, researchers and institutions by what they work on and where | Find labs in Massachusetts working on cryo-EM of ion channels. |
+| `find_research_groups` | Labs, researchers and institutions by what they work on and where | Find labs in Massachusetts that run CRISPR screens. |
 | `list_validation_requests` | Published computational findings whose authors write that they still need testing in a lab | Which published kinase predictions still need wet-lab testing? |
 | `prepare_quote_request` | A link to Labweave's quote form with your brief filled in. You check it and send it yourself | Get me quotes for H&E on 40 FFPE mouse liver blocks. |
 
