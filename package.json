@@ -1,0 +1,15 @@
+{
+  "name": "labweave-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Labweave: find contract labs and research groups, compare published lab prices, and prepare requests for quotes.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "labweave-mcp": "index.mjs" },
+  "files": ["index.mjs"],
+  "engines": { "node": ">=20" },
+  "homepage": "https://labweave.co/assistants",
+  "repository": { "type": "git", "url": "git+https://github.com/founden-bot/labweave-mcp.git" },
+  "keywords": ["mcp", "model-context-protocol", "cro", "contract-research", "core-facilities", "life-sciences", "lab-prices"],
+  "scripts": { "start": "node index.mjs", "test": "node --test" },
+  "dependencies": { "@modelcontextprotocol/server": "^2.6.0" }
+}
