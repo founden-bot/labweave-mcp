@@ -61,3 +61,4 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - Endpoint: `https://labweave.co/api/mcp/companies`
 - Official MCP Registry: `co.labweave/stocks-company-research`
 - Setup guide: [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
+- OpenBB Workspace backend (two apps: Listed Company Research by Theme and Lab Instrument Purchases by Maker): `https://labweave.co/api/openbb`
