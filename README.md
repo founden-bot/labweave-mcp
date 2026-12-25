@@ -1,4 +1,6 @@
 # Labweave MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-labweave-mcp-1308fabc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-labweave-mcp-1308fabc)
+
 
 Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States and Europe. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients five read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
 
