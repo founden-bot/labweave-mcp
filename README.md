@@ -70,3 +70,6 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
 - [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
 - [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
+- [Figshare Q1 2027 Lab Pricing Summary (DOI 10.6084/m9.figshare.35494204)](https://doi.org/10.6084/m9.figshare.35494204)
+- [Lab equipment prices, used/benchtop comparisons & grant budget calculator](https://labweave.co/labs/instruments/used)
+- Note: `find_commercial_labs` and `compare_lab_prices` return verified `accepted_samples`, `models`, `assay_formats`, and `comparison_page` fields for Q1 2027 experiment scoping.
