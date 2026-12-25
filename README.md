@@ -73,3 +73,4 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - [Figshare Q1 2027 Lab Pricing Summary (DOI 10.6084/m9.figshare.35494204)](https://doi.org/10.6084/m9.figshare.35494204)
 - [Lab equipment prices, used/benchtop comparisons & grant budget calculator](https://labweave.co/labs/instruments/used)
 - Note: `find_commercial_labs` and `compare_lab_prices` return verified `accepted_samples`, `models`, `assay_formats`, and `comparison_page` fields for Q1 2027 experiment scoping.
+- [Postman Public API Network (OpenAPI collection)](https://www.postman.com/labweave-5034133/labweave/collection/dwmvatm/labweave-scientific-lab-pricing-api)
