@@ -53,3 +53,11 @@ Labweave is free for research teams. A lab that wins work from a request may pay
 ## License
 
 MIT, for the code in this repository. Questions or corrections: hello@labweave.co
+
+## Second connector: what listed companies research
+
+For investors, analysts, and research platforms, Labweave also hosts a separate free read-only MCP server covering what scientists at 1,364 listed companies publish across 20 themes and what US federal agencies buy from listed lab instrument makers:
+
+- Endpoint: `https://labweave.co/api/mcp/companies`
+- Official MCP Registry: `co.labweave/stocks-company-research`
+- Setup guide: [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
