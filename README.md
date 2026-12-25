@@ -63,3 +63,10 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - Setup guide: [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
 - OpenBB Workspace backend (two apps: Listed Company Research by Theme and Lab Instrument Purchases by Maker): `https://labweave.co/api/openbb`
 - Discovery manifests: [`.well-known/mcp.json`](https://labweave.co/.well-known/mcp.json), [`.well-known/mcp/server-card.json`](https://labweave.co/.well-known/mcp/server-card.json), [`openapi.json`](https://labweave.co/openapi.json)
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
