@@ -90,3 +90,6 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - **33-Experiment US Core Cost Models (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Figshare DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
 - **G2 Official Product Profile:** https://www.g2.com/products/labweave
 - **French CIR 2,932 Approved Research Labs (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [French CIR directory](https://labweave.co/fr/agrement-cir)
+- **awesome-mcp-servers (merged PR #1883):** https://github.com/Sagargupta16/awesome-mcp-servers/pull/1883
+- **Mass Spectrometer Downtime & Service Contract Benchmarks (522 contracts, 66 repairs):** https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost
+- **High-Content Screening System Costs (under $200k to $1.25M):** https://labweave.co/blog/high-content-imager-cost
