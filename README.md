@@ -56,7 +56,7 @@ MIT, for the code in this repository. Questions or corrections: hello@labweave.c
 
 ## Second connector: what listed companies research
 
-For investors, analysts, and research platforms, Labweave also hosts a separate free read-only MCP server covering what scientists at 1,364 listed companies publish across 20 themes and what US federal agencies buy from listed lab instrument makers:
+For investors, analysts, and research platforms, Labweave also hosts a separate free read-only MCP server covering what scientists at 4,189 listed companies (1,675 active on the free MCP and OpenBB feeds, 3.32 million peer-reviewed papers) publish across 20 themes and what US federal agencies buy from listed lab instrument makers:
 
 - Endpoint: `https://labweave.co/api/mcp/companies`
 - Official MCP Registry: `co.labweave/stocks-company-research`
@@ -79,11 +79,13 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 
 - DEV.to Technical Tutorial: https://dev.to/labweave/querying-live-research-core-facility-prices-and-listed-company-rd-pipelines-via-mcp-no-api-key-535c
 - Hashnode Engineering Guide (OpenBB + MCP + Federal Instrument Data): https://labweave.hashnode.dev/benchmarking-public-biotech-and-life-science-r-d-pipelines-with-openbb-workspace-mcp-and-federal-instrument-data
-- 32 Interactive Experiment Cost Calculators: https://labweave.co/labs/cost-calculator
+- 33 Interactive Experiment Cost Calculators: https://labweave.co/labs/cost-calculator
 
 ## Listings
 
 - **mcpservers.org (Company Research):** https://mcpservers.org/servers/labweave-co-companies-assistant
 
-- **33-Experiment US Core Cost Models (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
+- **Company Research Exposure (4,189 Listed Companies, 3.32M Papers, CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25631233](https://doi.org/10.5281/zenodo.25631233) | [20 theme rankings](https://labweave.co/companies)
+- **33-Experiment US Core Cost Models (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Figshare DOI 10.6084/m9.figshare.35494606](https://doi.org/10.6084/m9.figshare.35494606) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
+- **G2 Official Product Profile:** https://www.g2.com/products/labweave
 - **French CIR 2,932 Approved Research Labs (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [French CIR directory](https://labweave.co/fr/agrement-cir)
