@@ -149,3 +149,10 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 ## Grant-ready Word & Excel exports
 
 Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](https://labweave.co/pricing#plans) unlock one-click Word (`.doc`) and Excel (`.csv`) exports across saved AI validation plans, all 33 [experiment cost calculators](https://labweave.co/labs/cost-calculator), and all 44 [published rate sheets](https://labweave.co/labs/prices).
+
+## Free Workspace & Self-Serve Pro / Lab Team Plans
+
+- **Free (no account required):** Run the [AI Experiment Validation Planner](https://labweave.co/labs/plan), compare [226 US & European contract labs](https://labweave.co/labs/compare), use all [33 experiment cost calculators](https://labweave.co/labs/cost-calculator), and query the keyless MCP server (`https://labweave.co/api/mcp`).
+- **Free account (instant signup, no card):** Save your first AI validation plan plus unlimited lab and researcher shortlists across sessions.
+- **Pro ($19/mo or $190/yr):** Unlimited saved validation plans plus one-click Word (`.doc`) and Excel (`.csv`) grant-ready exports across saved plans, all 33 cost calculators, all 44 rate sheets, side-by-side lab comparisons, and journal finder shortlists.
+- **Lab Team ($59/mo or $590/yr):** Everything in Pro plus read-only share links for PIs, lab managers, and procurement ([Pricing](https://labweave.co/pricing#plans)).
