@@ -109,6 +109,7 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - Setup guide: [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
 - OpenBB Workspace backend (two apps: Listed Company Research by Theme and Lab Instrument Purchases by Maker): `https://labweave.co/api/openbb`
 - Discovery manifests: [`.well-known/mcp.json`](https://labweave.co/.well-known/mcp.json), [`.well-known/mcp/server-card.json`](https://labweave.co/.well-known/mcp/server-card.json), [`openapi.json`](https://labweave.co/openapi.json)
+- A2A Agent Card: https://labweave.co/.well-known/agent-card.json
 
 ## Related Labweave open data and registries
 
