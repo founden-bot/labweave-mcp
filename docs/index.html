@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Q1 2027 AI-to-Wet-Lab Validation &amp; Pricing Estimator | Labweave</title>
+  <meta name="description" content="Estimate Q1 2027 wet-lab validation budgets for AI-accelerated research across 226 US and European commercial CROs and university core facilities, with real instrument stacks and published prices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary:#2655ed; --ink:#0f172a; --muted:#475569; --border:#e2e8f0; --bg:#ffffff; --subtle:#f8fafc; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'DM Sans',system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding-bottom:20px; border-bottom:1px solid var(--border); flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-weight:700; font-size:18px; }
+    .nav-actions { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:10px 16px; border-radius:10px; font-weight:600; font-size:14px; text-decoration:none; cursor:pointer; border:1px solid transparent; transition:opacity .15s; }
+    .btn-primary { background:var(--primary); color:#fff; }
+    .btn-primary:hover { opacity:.92; }
+    .btn-outline { background:#fff; color:var(--ink); border-color:var(--border); }
+    .btn-outline:hover { background:var(--subtle); }
+    h1 { font-size:clamp(28px,4vw,40px); line-height:1.15; letter-spacing:-0.02em; margin:28px 0 12px; }
+    .lead { font-size:17px; color:var(--muted); max-width:740px; margin:0 0 24px; }
+    .panel { background:var(--subtle); border:1px solid var(--border); border-radius:14px; padding:20px; margin:24px 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:16px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; }
+    .card h3 { margin:0; font-size:16px; }
+    .meta { font-size:13px; color:var(--muted); }
+    .price { font-size:18px; font-weight:700; color:var(--ink); }
+    .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:#eff6ff; color:#1d4ed8; font-weight:500; }
+    label { display:block; font-weight:600; font-size:14px; margin-bottom:6px; }
+    textarea, select, input { width:100%; font:inherit; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:#fff; color:var(--ink); }
+    .controls { display:grid; grid-template-columns:2fr 1fr; gap:12px; margin-bottom:14px; }
+    @media (max-width:640px) { .controls { grid-template-columns:1fr; } }
+    .est-box { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px; margin-top:14px; }
+    .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:14px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; margin-top:14px; background:#fff; border-radius:12px; overflow:hidden; border:1px solid var(--border); }
+    th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { background:var(--subtle); font-weight:600; color:var(--ink); }
+    .footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; }
+    code { background:#eef2ff; padding:2px 6px; border-radius:6px; font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="https://labweave.co/?utm_source=github_pages&utm_medium=tool&utm_campaign=q1_2027_budget">
+        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2655ed" fill-opacity="0.12"/><path d="M16 18h10v28H16V18zm14 14h10v14H30V32zm14-14h10v28H44V18z" fill="#2655ed"/></svg>
+        Labweave
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="https://labweave.co/labs/plan?utm_source=github_pages&utm_medium=tool&utm_campaign=q1_2027_budget">AI Validation Planner</a>
+        <a class="btn btn-outline" href="https://labweave.co/pricing?utm_source=github_pages&utm_medium=tool&utm_campaign=q1_2027_budget#plans">Pro ($19/mo) &amp; Lab Team</a>
+        <a class="btn btn-primary" href="https://labweave.co/login?mode=signup&next=%2Flabs%2Fplan&utm_source=github_pages&utm_medium=tool&utm_campaign=q1_2027_budget">Create free account</a>
+      </div>
+    </header>
+
+    <h1>Q1 2027 AI-Accelerated Research: Wet-Lab Stack &amp; Budget Estimator</h1>
+    <p class="lead">
+      Turn an AI prediction, computational biology hypothesis, or Q1 2027 grant plan into concrete wet-lab budgets backed by <strong>226 US and European commercial CROs</strong> and published university core facility rate sheets, including the instruments and workflows each lab runs together.
+    </p>
+
+    <section class="panel" aria-label="Interactive budget estimator">
+      <div class="controls">
+        <div>
+          <label for="wf">Validation workflow &amp; instrument stack</label>
+          <select id="wf">
+            <option value="rna">Bulk RNA-seq (Poly-A prep + Illumina NovaSeq X Plus, 20-30M PE150)</option>
+            <option value="scrna">Single-cell RNA-seq (10x Genomics Chromium GEM-X + NovaSeq lane)</option>
+            <option value="protein">De novo protein / antibody expression + BLI/SPR binding (CHO/cell-free + Carterra/Biacore)</option>
+            <option value="proteomics">Quantitative proteomics (LC-MS/MS on Orbitrap Astral / timsTOF DIA-PASEF)</option>
+            <option value="xray">Structural biology / X-ray crystallography (Automated crystallization + synchrotron)</option>
+            <option value="spatial">Spatial transcriptomics (10x Visium HD / Xenium / NanoString CosMx)</option>
+          </select>
+        </div>
+        <div>
+          <label for="n">Samples / constructs / slides</label>
+          <input id="n" type="number" min="1" max="500" value="12">
+        </div>
+      </div>
+
+      <div class="est-box" id="out"></div>
+
+      <div class="row">
+        <a id="cta-plan" class="btn btn-primary" href="https://labweave.co/labs/plan?utm_source=github_pages">Run full multi-step AI validation plan (free)</a>
+        <a id="cta-calc" class="btn btn-outline" href="https://labweave.co/labs/cost-calculator?utm_source=github_pages">Open detailed cost calculator</a>
+        <a class="btn btn-outline" href="https://labweave.co/pricing?utm_source=github_pages#plans">Export Word &amp; Excel grant pack (Pro $19/mo)</a>
+      </div>
+    </section>
+
+    <h2>Published US &amp; European Reference Ranges by Workflow Stack</h2>
+    <p class="meta">Every range below summarizes published external academic and commercial rates compiled on Labweave with source URLs attached. A facility quote for your study is what binds.</p>
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Workflow</th>
+            <th>Instruments &amp; Tools Run Together</th>
+            <th>Published Indicative Range</th>
+            <th>Typical Turnaround</th>
+            <th>Live Labweave Surface</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bulk RNA-seq</strong></td>
+            <td>TapeStation QC, poly-A / ribo-depletion prep, Illumina NovaSeq X Plus PE150</td>
+            <td>$190 to $460 / sample</td>
+            <td>2 to 4 weeks</td>
+            <td><a href="https://labweave.co/labs/cost-calculator/rna-seq?utm_source=github_pages">RNA-seq calculator</a></td>
+          </tr>
+          <tr>
+            <td><strong>Single-cell RNA-seq</strong></td>
+            <td>10x Genomics Chromium GEM-X capture, cDNA library prep, NovaSeq sequencing</td>
+            <td>$1,900 to $3,350 / sample</td>
+            <td>3 to 5 weeks</td>
+            <td><a href="https://labweave.co/labs/cost-calculator/single-cell-rna-seq?utm_source=github_pages">Single-cell calculator</a></td>
+          </tr>
+          <tr>
+            <td><strong>Antibody &amp; Protein Validation</strong></td>
+            <td>Gene synthesis, CHO/cell-free expression, SDS-PAGE/SEC, Biacore or Carterra SPR</td>
+            <td>$49 to $159 / construct</td>
+            <td>2 to 4 weeks</td>
+            <td><a href="https://labweave.co/labs/commercial/antibodies-proteins?utm_source=github_pages">39 protein CROs</a></td>
+          </tr>
+          <tr>
+            <td><strong>Quantitative Proteomics</strong></td>
+            <td>SP3/trypsin digest, Evosep One LC, Thermo Orbitrap Astral or Bruker timsTOF</td>
+            <td>$150 to $450 / sample</td>
+            <td>2 to 4 weeks</td>
+            <td><a href="https://labweave.co/labs/prices/proteomics?utm_source=github_pages">Proteomics rates</a></td>
+          </tr>
+          <tr>
+            <td><strong>X-ray Crystallography</strong></td>
+            <td>Automated sitting-drop screening, cryo-loop mounting, synchrotron diffraction</td>
+            <td>$300 to $1,200 / structure</td>
+            <td>2 to 6 weeks</td>
+            <td><a href="https://labweave.co/labs/prices/x-ray-crystallography?utm_source=github_pages">30 crystallography cores</a></td>
+          </tr>
+          <tr>
+            <td><strong>Spatial Transcriptomics</strong></td>
+            <td>FFPE sectioning, 10x Visium HD / Xenium or NanoString CosMx, H&amp;E imaging</td>
+            <td>$2,500 to $8,500 / slide</td>
+            <td>3 to 6 weeks</td>
+            <td><a href="https://labweave.co/blog/spatial-transcriptomics-cost?utm_source=github_pages">Spatial pricing guide</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="panel">
+      <h2 style="margin-top:0">Run from Python, Claude, ChatGPT, or Cursor</h2>
+      <p class="meta">Zero API key required for public validation planning and lab pricing lookups.</p>
+      <p><code>pip install labweave</code> &nbsp;|&nbsp; Keyless remote MCP: <code>https://labweave.co/api/mcp</code> &nbsp;|&nbsp; <a href="https://colab.research.google.com/github/founden-bot/labweave-mcp/blob/main/examples/ai_finding_to_wet_lab_budget.ipynb">Open Google Colab Notebook</a></p>
+      <div class="row">
+        <a class="btn btn-primary" href="https://labweave.co/login?mode=signup&next=%2Flabs%2Fplan&utm_source=github_pages">Save your first validation plan free</a>
+        <a class="btn btn-outline" href="https://labweave.co/pricing?utm_source=github_pages#plans">Pro ($19/mo) &amp; Lab Team ($59/mo)</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Operated by O-mega Enterprise, Inc. (Labweave) · <a href="https://labweave.co/labs/compare?utm_source=github_pages">Compare 44 experiments</a> · <a href="https://github.com/founden-bot/labweave-mcp">GitHub repository</a></span>
+      <span>Data licensed CC BY 4.0 · Source URLs attached to every rate</span>
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {
+      rna: {
+        name: "Bulk RNA-seq",
+        unit: "sample",
+        low: 190,
+        high: 460,
+        turnaround: "2 to 4 weeks",
+        stack: "RNA QC (TapeStation/RIN), poly-A or ribo-depletion library prep, Illumina NovaSeq X Plus (20-30M PE150 reads), FASTQ delivery",
+        prompt: "We have {n} biological samples from a perturbation screen and need bulk RNA-seq (20-30M PE150 reads on NovaSeq) to validate AI-predicted transcriptional pathways.",
+        calc: "https://labweave.co/labs/cost-calculator/rna-seq?utm_source=github_pages"
+      },
+      scrna: {
+        name: "Single-cell RNA-seq",
+        unit: "sample",
+        low: 1900,
+        high: 3350,
+        turnaround: "3 to 5 weeks",
+        stack: "Cell viability QC, 10x Genomics Chromium GEM-X capture & library prep, Illumina NovaSeq sequencing, Cell Ranger output",
+        prompt: "We need 10x Genomics Chromium single-cell RNA-seq on {n} samples to validate AI-predicted cell-state transitions.",
+        calc: "https://labweave.co/labs/cost-calculator/single-cell-rna-seq?utm_source=github_pages"
+      },
+      protein: {
+        name: "De novo protein expression & SPR binding",
+        unit: "construct",
+        low: 49,
+        high: 159,
+        turnaround: "2 to 4 weeks",
+        stack: "Gene synthesis, high-throughput cell-free or mammalian CHO expression, SDS-PAGE/SEC purity check, Carterra LSA or Biacore SPR binding kinetics",
+        prompt: "Our AI protein design model generated {n} candidate binders; we need expression, purity QC, and SPR/BLI affinity validation.",
+        calc: "https://labweave.co/labs/commercial/antibodies-proteins?utm_source=github_pages"
+      },
+      proteomics: {
+        name: "Quantitative LC-MS/MS proteomics",
+        unit: "sample",
+        low: 150,
+        high: 450,
+        turnaround: "2 to 4 weeks",
+        stack: "Sample lysis & SP3 trypsin digest, nanoLC separation, Thermo Orbitrap Astral or Bruker timsTOF DIA-PASEF acquisition, DIA-NN / Spectronaut quantitation",
+        prompt: "We need quantitative DIA LC-MS/MS proteomics on {n} samples to validate computational pathway predictions.",
+        calc: "https://labweave.co/labs/prices/proteomics?utm_source=github_pages"
+      },
+      xray: {
+        name: "X-ray crystallography",
+        unit: "structure",
+        low: 300,
+        high: 1200,
+        turnaround: "2 to 6 weeks",
+        stack: "Automated sitting-drop crystallization trays, crystal harvesting, synchrotron diffraction data collection, structure refinement",
+        prompt: "We need X-ray crystal structures for {n} ligand-protein complexes to confirm AlphaFold3 binding poses.",
+        calc: "https://labweave.co/labs/prices/x-ray-crystallography?utm_source=github_pages"
+      },
+      spatial: {
+        name: "Spatial transcriptomics",
+        unit: "slide / capture area",
+        low: 2500,
+        high: 8500,
+        turnaround: "3 to 6 weeks",
+        stack: "FFPE block sectioning & DV200 QC, 10x Visium HD / Xenium or NanoString CosMx run, H&E imaging, spatial count matrix",
+        prompt: "We need spatial transcriptomics across {n} FFPE tissue slides to validate computational tumor microenvironment signatures.",
+        calc: "https://labweave.co/blog/spatial-transcriptomics-cost?utm_source=github_pages"
+      }
+    };
+    function fmt(v) { return "$" + Math.round(v).toLocaleString("en-US"); }
+    function update() {
+      const key = document.getElementById("wf").value;
+      const n = Math.max(1, Math.min(500, parseInt(document.getElementById("n").value || "1", 10) || 1));
+      const d = DATA[key];
+      const lo = d.low * n, hi = d.high * n;
+      document.getElementById("out").innerHTML =
+        `<span class="tag">${d.turnaround} typical</span>` +
+        `<div class="price" style="margin-top:8px">${fmt(lo)} to ${fmt(hi)} indicative (${n} ${d.unit}${n === 1 ? "" : "s"})</div>` +
+        `<div class="meta" style="margin-top:4px"><strong>Per ${d.unit}:</strong> ${fmt(d.low)} to ${fmt(d.high)}</div>` +
+        `<div class="meta" style="margin-top:6px"><strong>Instruments &amp; workflow stack:</strong> ${d.stack}</div>`;
+      const prompt = d.prompt.replace("{n}", String(n));
+      document.getElementById("cta-plan").href = "https://labweave.co/labs/plan?utm_source=github_pages&prompt=" + encodeURIComponent(prompt);
+      document.getElementById("cta-calc").href = d.calc;
+    }
+    document.getElementById("wf").addEventListener("change", update);
+    document.getElementById("n").addEventListener("input", update);
+    update();
+  </script>
+</body>
+</html>
