@@ -79,3 +79,5 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 
 - A2A Agent Card: https://labweave.co/.well-known/agent-card.json
 - DEV.to Technical Tutorial: https://dev.to/labweave/querying-live-research-core-facility-prices-and-listed-company-rd-pipelines-via-mcp-no-api-key-535c
+- Hashnode Engineering Guide (OpenBB + MCP + Federal Instrument Data): https://labweave.hashnode.dev/benchmarking-public-biotech-and-life-science-r-d-pipelines-with-openbb-workspace-mcp-and-federal-instrument-data
+- 32 Interactive Experiment Cost Calculators: https://labweave.co/labs/cost-calculator
