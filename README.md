@@ -144,3 +144,8 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 
 - DEV.to AI Experiment Validation Planner Tutorial: https://dev.to/labweave/from-ai-prediction-to-wet-lab-validation-plan-open-python-cli-colab-notebook-and-keyless-mcp-for-12g0
 - Hashnode AI-Accelerated Wet-Lab Validation Workflow Guide: https://labweave.hashnode.dev/ai-accelerated-wet-lab-validation-workflows-mapping-predictions-to-226-us-eu-cros-core-prices-and-q1-grant-budgets
+
+
+## Grant-ready Word & Excel exports
+
+Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](https://labweave.co/pricing#plans) unlock one-click Word (`.doc`) and Excel (`.csv`) exports across saved AI validation plans, all 33 [experiment cost calculators](https://labweave.co/labs/cost-calculator), and all 44 [published rate sheets](https://labweave.co/labs/prices).
