@@ -179,3 +179,10 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 - **Free account (instant signup, no card):** Save your first AI validation plan plus unlimited lab and researcher shortlists across sessions.
 - **Pro ($19/mo or $190/yr):** Unlimited saved validation plans plus one-click Word (`.doc`) and Excel (`.csv`) grant-ready exports across saved plans, all 33 cost calculators, all 44 rate sheets, side-by-side lab comparisons, and journal finder shortlists.
 - **Lab Team ($59/mo or $590/yr):** Everything in Pro plus read-only share links for PIs, lab managers, and procurement ([Pricing](https://labweave.co/pricing#plans)).
+
+
+## Q1 2027 Commercial CRO Directory (306 US & European Labs)
+
+- Interactive filterable directory (pricing indications, stated turnaround, GLP/GMP/ISO standards, accepted samples, and mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
+- Open CSV & JSON dataset (CC BY 4.0, 306 CROs across 14 experiment areas): https://doi.org/10.5281/zenodo.25668798
+- Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
