@@ -15,7 +15,9 @@ Turn an AI prediction, computational biology finding, or hypothesis into an orde
 ### Python client & CLI (zero dependencies)
 
 ```bash
-pip install git+https://github.com/founden-bot/labweave-mcp.git
+pip install labweave
+# Or latest from GitHub:
+# pip install git+https://github.com/founden-bot/labweave-mcp.git
 
 # Generate a wet-lab validation plan from the terminal
 labweave plan "Our generative model designed a nanobody targeting HER2 and we want binding affinity and cell-line validation."
@@ -47,6 +49,23 @@ curl -s -X POST https://labweave.co/api/plan \
   -H "Content-Type: application/json" \
   -d '{"brief":"Our model predicts knocking out TREM2 raises microglial phagocytosis in human iPSC-derived microglia."}'
 ```
+
+## Q1 2027 AI-to-Wet-Lab Benchmarks: Tools, Instruments & Published Pricing
+
+Labweave focuses on **AI-accelerated research**: connecting computational-biology, biotech, and academic R&D teams with the exact university core facilities and commercial CROs that run the wet-lab experiments behind AI-generated findings, with published pricing indications and the instruments and workflows each lab runs together.
+
+| Validation Workflow | Instruments & Wet-Lab Stack | Published Indicative Range (US/EU) | Typical Turnaround | Interactive Tool |
+| --- | --- | --- | --- | --- |
+| Bulk RNA-seq (DE & pathway confirmation) | Poly-A / ribo-depletion prep + Illumina NovaSeq X Plus (20-30M PE150 reads) | $190 to $460 / sample (external academic & commercial) | 2 to 4 weeks | [RNA-seq Calculator](https://labweave.co/labs/cost-calculator/rna-seq?utm_source=pypi) |
+| Single-cell RNA-seq (scRNA-seq) | 10x Genomics Chromium GEM-X + Illumina NovaSeq sequencing | $1,900 to $3,350 / sample (prep + lane) | 3 to 5 weeks | [Single-cell Calculator](https://labweave.co/labs/cost-calculator/single-cell-rna-seq?utm_source=pypi) |
+| De novo protein & antibody validation | Automated cell-free / CHO expression + BLI / Biacore / Carterra SPR binding | $49 to $159 / construct (expression & SPR binding) | 2 to 4 weeks | [Antibody & Protein CROs](https://labweave.co/labs/commercial/antibodies-proteins?utm_source=pypi) |
+| Quantitative proteomics (LC-MS/MS) | Trypsin digest + Thermo Orbitrap Astral / Bruker timsTOF DIA-PASEF | $150 to $450 / sample | 2 to 4 weeks | [Proteomics Prices](https://labweave.co/labs/prices/proteomics?utm_source=pypi) |
+| Structural biology (X-ray / Cryo-EM) | Automated crystallization / Vitrobot grid prep + Synchrotron / Titan Krios | $300 to $1,200 / small-molecule structure | 2 to 6 weeks | [X-ray Crystallography Rates](https://labweave.co/labs/prices/x-ray-crystallography?utm_source=pypi) |
+| Spatial transcriptomics | 10x Visium HD / Xenium / NanoString CosMx + H&E imaging | $2,500 to $8,500 / slide or capture area | 3 to 6 weeks | [Spatial Pricing Guide](https://labweave.co/blog/spatial-transcriptomics-cost?utm_source=pypi) |
+
+- **Free account (`$0`)**: Run unlimited AI validation plans, bookmark labs, and save your first validation plan at [labweave.co/labs/plan](https://labweave.co/labs/plan?utm_source=pypi).
+- **Pro (`$19/mo` or `$190/yr`)**: Unlimited saved validation plans + one-click Word (`.doc`) and Excel (`.csv`) grant-budget exports across all 33 cost calculators, 44 published rate sheets, and 226 commercial CRO shortlists ([Start Pro](https://labweave.co/pricing?utm_source=pypi#plans)).
+- **Lab Team (`$59/mo` or `$590/yr`)**: Everything in Pro + read-only share links for PIs, lab managers, and procurement review ([Start Lab Team](https://labweave.co/pricing?utm_source=pypi#plans)).
 
 ## Tools
 
