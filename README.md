@@ -2,6 +2,52 @@
 
 Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States and Europe. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients five read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
 
+## AI Experiment Validation Planner, Python CLI, R Client & Colab Notebook
+
+Turn an AI prediction, computational biology finding, or hypothesis into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities, with verified published outside-user prices, typical turnaround times, and prefilled quote links:
+
+- **Interactive web planner (free, no account):** [labweave.co/labs/plan](https://labweave.co/labs/plan)
+- **One-click Google Colab notebook:** [Open in Google Colab](https://colab.research.google.com/github/founden-bot/labweave-mcp/blob/main/examples/ai_finding_to_wet_lab_budget.ipynb)
+- **Self-serve Pro ($19/mo or $190/yr) and Lab Team ($59/mo or $590/yr) workspace plans** (saved plans, Word `.doc` and Excel `.csv` grant budget exports, read-only lab share links): [labweave.co/pricing#plans](https://labweave.co/pricing#plans)
+
+![Typical wet-lab validation turnaround and published prices across US and European CROs and university core facilities](https://raw.githubusercontent.com/founden-bot/labweave-mcp/main/assets/planner-workflow-2026.png)
+
+### Python client & CLI (zero dependencies)
+
+```bash
+pip install git+https://github.com/founden-bot/labweave-mcp.git
+
+# Generate a wet-lab validation plan from the terminal
+labweave plan "Our generative model designed a nanobody targeting HER2 and we want binding affinity and cell-line validation."
+
+# Export directly to CSV for a grant justification or lab procurement sheet
+labweave plan "RNA-seq suggests gene X drives MEK inhibitor resistance in melanoma lines." --csv > validation_plan.csv
+
+# Query published core facility prices and commercial CROs directly via MCP
+labweave prices "Single-cell RNA-seq" --place US
+labweave labs "Structure and binding" --place EU
+```
+
+Or import in Python (`examples/validate_ai_finding.py`):
+
+```python
+from labweave import plan_validation, compare_lab_prices, find_commercial_labs
+
+plan = plan_validation("Our model predicts knocking out TREM2 raises microglial phagocytosis in human iPSC-derived microglia.")
+```
+
+### R / Bioconductor client
+
+See [`examples/labweave_client.R`](examples/labweave_client.R) for `labweave_plan()` and `labweave_mcp()` using standard `httr2` and `jsonlite`.
+
+### Direct REST API (no key required)
+
+```bash
+curl -s -X POST https://labweave.co/api/plan \
+  -H "Content-Type: application/json" \
+  -d '{"brief":"Our model predicts knocking out TREM2 raises microglial phagocytosis in human iPSC-derived microglia."}'
+```
+
 ## Tools
 
 | Tool | What it answers | Ask, for example |
