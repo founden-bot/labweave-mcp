@@ -139,3 +139,5 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - **awesome-mcp-servers (merged PR #1883):** https://github.com/Sagargupta16/awesome-mcp-servers/pull/1883
 - **Mass Spectrometer Downtime & Service Contract Benchmarks (522 contracts, 66 repairs):** https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost
 - **High-Content Screening System Costs (under $200k to $1.25M):** https://labweave.co/blog/high-content-imager-cost
+
+- **AI Experiment Validation Planner (Zenodo Software DOI 10.5281/zenodo.25647998):** https://doi.org/10.5281/zenodo.25647998 | [ELIXIR bio.tools (`labweave_validation_planner`)](https://bio.tools/labweave_validation_planner) | [Web planner](https://labweave.co/labs/plan) | [Pro & Lab Team plans](https://labweave.co/pricing#plans)
