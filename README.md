@@ -7,7 +7,7 @@ Find a lab to run an experiment, from inside an AI assistant. [Labweave](https:/
 
 ## AI Experiment Validation Planner, Python CLI, R Client & Colab Notebook
 
-Turn an AI prediction, computational biology finding, or hypothesis into an ordered wet-lab validation plan matched to 226 US and European commercial CROs and university core facilities, with verified published outside-user prices, typical turnaround times, and prefilled quote links:
+Turn an AI prediction, computational biology finding, or hypothesis into an ordered wet-lab validation plan matched to 281 US and European commercial CROs and university core facilities, with verified published outside-user prices, typical turnaround times, and prefilled quote links:
 
 - **Interactive web planner (free, no account):** [labweave.co/labs/plan](https://labweave.co/labs/plan)
 - **One-click Google Colab notebook:** [Open in Google Colab](https://colab.research.google.com/github/founden-bot/labweave-mcp/blob/main/examples/ai_finding_to_wet_lab_budget.ipynb)
@@ -67,7 +67,7 @@ Labweave focuses on **AI-accelerated research**: connecting computational-biolog
 | Spatial transcriptomics | 10x Visium HD / Xenium / NanoString CosMx + H&E imaging | $2,500 to $8,500 / slide or capture area | 3 to 6 weeks | [Spatial Pricing Guide](https://labweave.co/blog/spatial-transcriptomics-cost?utm_source=pypi) |
 
 - **Free account (`$0`)**: Run unlimited AI validation plans, bookmark labs, and save your first validation plan at [labweave.co/labs/plan](https://labweave.co/labs/plan?utm_source=pypi).
-- **Pro (`$19/mo` or `$190/yr`)**: Unlimited saved validation plans + one-click Word (`.doc`) and Excel (`.csv`) grant-budget exports across all 33 cost calculators, 44 published rate sheets, and 226 commercial CRO shortlists ([Start Pro](https://labweave.co/pricing?utm_source=pypi#plans)).
+- **Pro (`$19/mo` or `$190/yr`)**: Unlimited saved validation plans + one-click Word (`.doc`) and Excel (`.csv`) grant-budget exports across all 33 cost calculators, 44 published rate sheets, and 281 commercial CRO shortlists ([Start Pro](https://labweave.co/pricing?utm_source=pypi#plans)).
 - **Lab Team (`$59/mo` or `$590/yr`)**: Everything in Pro + read-only share links for PIs, lab managers, and procurement review ([Start Lab Team](https://labweave.co/pricing?utm_source=pypi#plans)).
 
 ## Tools
@@ -175,7 +175,7 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 
 ## Free Workspace & Self-Serve Pro / Lab Team Plans
 
-- **Free (no account required):** Run the [AI Experiment Validation Planner](https://labweave.co/labs/plan), compare [226 US & European contract labs](https://labweave.co/labs/compare), use all [33 experiment cost calculators](https://labweave.co/labs/cost-calculator), and query the keyless MCP server (`https://labweave.co/api/mcp`).
+- **Free (no account required):** Run the [AI Experiment Validation Planner](https://labweave.co/labs/plan), compare [281 US & European contract labs](https://labweave.co/labs/compare), use all [33 experiment cost calculators](https://labweave.co/labs/cost-calculator), and query the keyless MCP server (`https://labweave.co/api/mcp`).
 - **Free account (instant signup, no card):** Save your first AI validation plan plus unlimited lab and researcher shortlists across sessions.
 - **Pro ($19/mo or $190/yr):** Unlimited saved validation plans plus one-click Word (`.doc`) and Excel (`.csv`) grant-ready exports across saved plans, all 33 cost calculators, all 44 rate sheets, side-by-side lab comparisons, and journal finder shortlists.
 - **Lab Team ($59/mo or $590/yr):** Everything in Pro plus read-only share links for PIs, lab managers, and procurement ([Pricing](https://labweave.co/pricing#plans)).
