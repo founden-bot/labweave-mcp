@@ -78,6 +78,7 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 ## Additional Discovery & Guides
 
 - DEV.to Technical Tutorial: https://dev.to/labweave/querying-live-research-core-facility-prices-and-listed-company-rd-pipelines-via-mcp-no-api-key-535c
+- DEV.to Data Analysis (Core Facility Commercial Markups & 4,189 Listed Companies): https://dev.to/labweave/us-core-facility-commercial-markups-10x-vs-27x-and-corporate-rd-output-across-4189-listed-2lf1
 - Hashnode Engineering Guide (OpenBB + MCP + Federal Instrument Data): https://labweave.hashnode.dev/benchmarking-public-biotech-and-life-science-r-d-pipelines-with-openbb-workspace-mcp-and-federal-instrument-data
 - 33 Interactive Experiment Cost Calculators: https://labweave.co/labs/cost-calculator
 
