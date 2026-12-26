@@ -140,7 +140,7 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - **Mass Spectrometer Downtime & Service Contract Benchmarks (522 contracts, 66 repairs):** https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost
 - **High-Content Screening System Costs (under $200k to $1.25M):** https://labweave.co/blog/high-content-imager-cost
 
-- **AI Experiment Validation Planner (Zenodo Software DOI 10.5281/zenodo.25647998):** https://doi.org/10.5281/zenodo.25647998 | [ELIXIR bio.tools (`labweave_validation_planner`)](https://bio.tools/labweave_validation_planner) | [Web planner](https://labweave.co/labs/plan) | [Pro & Lab Team plans](https://labweave.co/pricing#plans)
+- **AI Experiment Validation Planner (Zenodo Software DOI 10.5281/zenodo.25647998):** https://doi.org/10.5281/zenodo.25647998 | [ELIXIR bio.tools (`labweave_validation_planner`)](https://bio.tools/labweave_validation_planner · [Academic Lab Comparator (`bio.tools/labweave_academic_lab_finder`)](https://bio.tools/labweave_academic_lab_finder)) | [Web planner](https://labweave.co/labs/plan) | [Pro & Lab Team plans](https://labweave.co/pricing#plans)
 
 - DEV.to AI Experiment Validation Planner Tutorial: https://dev.to/labweave/from-ai-prediction-to-wet-lab-validation-plan-open-python-cli-colab-notebook-and-keyless-mcp-for-12g0
 - Hashnode AI-Accelerated Wet-Lab Validation Workflow Guide: https://labweave.hashnode.dev/ai-accelerated-wet-lab-validation-workflows-mapping-predictions-to-226-us-eu-cros-core-prices-and-q1-grant-budgets
