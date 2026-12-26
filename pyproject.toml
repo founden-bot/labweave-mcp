@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labweave"
+version = "0.1.0"
+description = "Python client and CLI for Labweave: turn AI findings into wet-lab validation plans, compare US and European core facility and CRO prices, and prepare quote requests."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Labweave (O-mega Enterprise, Inc.)", email = "hello@labweave.co"}]
+keywords = ["bioinformatics", "wet-lab", "cro", "core-facility", "ai-for-science", "mcp", "experiment-planning", "biotech"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.urls]
+Homepage = "https://labweave.co/labs/plan"
+Documentation = "https://labweave.co/assistants"
+Pricing = "https://labweave.co/pricing#plans"
+Repository = "https://github.com/founden-bot/labweave-mcp"
+
+[project.scripts]
+labweave = "labweave.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["labweave*"]
