@@ -84,3 +84,6 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 ## Listings
 
 - **mcpservers.org (Company Research):** https://mcpservers.org/servers/labweave-co-companies-assistant
+
+- **33-Experiment US Core Cost Models (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644067](https://doi.org/10.5281/zenodo.25644067) | [Interactive calculators](https://labweave.co/labs/cost-calculator)
+- **French CIR 2,932 Approved Research Labs (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [French CIR directory](https://labweave.co/fr/agrement-cir)
