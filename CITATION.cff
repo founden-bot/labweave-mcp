@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Labweave's AI Experiment Validation Planner, Python/R CLI, or MCP server in your research or grant budget, please cite it as below."
+type: software
+title: "Labweave AI Experiment Validation Planner, Python/R Client, and MCP Server"
+version: 0.1.0
+date-released: 2026-12-26
+doi: 10.5281/zenodo.25647998
+url: "https://labweave.co/labs/plan"
+repository-code: "https://github.com/founden-bot/labweave-mcp"
+license: MIT
+authors:
+  - name: "Labweave (O-mega Enterprise, Inc.)"
+    email: "hello@labweave.co"
+keywords:
+  - bioinformatics
+  - wet-lab validation
+  - core facilities
+  - contract research organizations
+  - AI for science
+  - Model Context Protocol
