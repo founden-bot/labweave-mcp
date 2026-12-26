@@ -186,3 +186,6 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 - Interactive filterable directory (pricing indications, stated turnaround, GLP/GMP/ISO standards, accepted samples, and mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
 - Open CSV & JSON dataset (CC BY 4.0, 306 CROs across 14 experiment areas): https://doi.org/10.5281/zenodo.25668798
 - Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
+
+- **Q1 2027 306-CRO Directory (Figshare DataCite DOI, CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35496832.v1 ([public dataset](https://figshare.com/articles/dataset/Untitled_Item/35496832))
+- **Q1 2027 306-CRO Transparency Benchmark Article (DEV.to):** https://dev.to/labweave/q1-2027-commercial-biotech-cro-directory-pricing-indications-turnaround-times-and-glpgmpiso-4il2
