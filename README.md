@@ -3,7 +3,7 @@
 > **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [Q1 2027 44-Assay Practitioner Brief & Editor Kit (PDF/CSV/Chart, CC BY 4.0)](https://founden-bot.github.io/labweave-mcp/q1-2027-ai-wetlab-brief.html) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
 
 
-Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients six read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
+Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients eight read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
 
 ## Commercial lab prices for research budgets
 
@@ -86,10 +86,12 @@ Labweave focuses on **AI-accelerated research**: connecting computational-biolog
 | --- | --- | --- |
 | `find_commercial_labs` | Contract research labs (CROs) by kind of work and place, with the services, prices, turnaround times and quality standards each prints on its own site | Which CROs run patch clamp studies in Europe? |
 | `compare_lab_prices` | What university, institute and commercial labs publish as prices for one kind of experiment | What does bulk RNA-seq cost per sample for an outside lab? |
+| `look_up_test_prices` | What labs charge to test a product, a material, a drug candidate, water or soil, and what a safety study costs, with each lab's method, turnaround time and sample size | What does it cost to test a hot sauce for heavy metals and Salmonella? |
 | `look_up_instrument_prices` | New purchase prices, used asking prices and service costs where available | What are typical asking prices for a used GC-MS system? |
 | `find_research_groups` | Labs, researchers and institutions by what they work on and where | Find academic research groups in Massachusetts that use CRISPR screens, for a collaboration. |
 | `list_validation_requests` | Published computational findings whose authors write that they still need testing in a lab | Which published kinase predictions still need wet-lab testing? |
 | `prepare_quote_request` | A link to Labweave's quote form with your brief filled in. You check it and send it yourself | Get me quotes for H&E on 40 FFPE mouse liver blocks. |
+| `prepare_test_request` | A link to Labweave's form for a lab test, filled in. You check it and send it yourself | Get me prices from labs to test 3 batches of my protein powder for heavy metals. |
 
 ## Use the hosted server
 
