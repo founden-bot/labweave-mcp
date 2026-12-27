@@ -3,11 +3,21 @@
 > **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [Q1 2027 44-Assay Practitioner Brief & Editor Kit (PDF/CSV/Chart, CC BY 4.0)](https://founden-bot.github.io/labweave-mcp/q1-2027-ai-wetlab-brief.html) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
 
 
-Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States and Europe. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients five read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
+Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients six read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
+
+## Commercial lab prices for research budgets
+
+[Download the pricing data in JSON](https://founden-bot.github.io/labweave-mcp/commercial-lab-prices-2026-12-27.json) · [NMR comparison in CSV](https://founden-bot.github.io/labweave-mcp/nmr-lab-prices-2026-12-27.csv) · [Browse contract labs](https://labweave.co/labs/commercial?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison)
+
+On 27 December 2026 the directory included 306 commercial labs. We found at least one price for 52, turnaround information for 111 and materials or equipment information for 114. These groups overlap. The file groups examples by 14 services and 87 test categories and retains each rate’s billing unit, terms and source where available. Missing prices are unknown.
+
+For example, NuMega Resonance Labs lists routine proton NMR at $53 per sample. Process NMR Associates lists $95 per sample without interpretation. Ask what each rate includes before comparing totals. Use `compare_lab_prices` with `{"kind":"NMR"}` in an MCP client for the current results.
+
+[Plan a study](https://labweave.co/labs/plan?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison) or [compare subscription options](https://labweave.co/pricing?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison#plans). The data files above are free under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite Labweave, the snapshot date and the listed pricing sources.
 
 ## AI Experiment Validation Planner, Python CLI, R Client & Colab Notebook
 
-Turn an AI prediction, computational biology finding, or hypothesis into an ordered wet-lab validation plan matched to 281 US and European commercial CROs and university core facilities, with verified published outside-user prices, typical turnaround times, and prefilled quote links:
+Turn an AI prediction, computational biology finding, or hypothesis into an ordered wet-lab validation plan matched to contract labs and university core facilities. Check available prices, timing and capabilities before you request a quote.
 
 - **Interactive web planner (free, no account):** [labweave.co/labs/plan](https://labweave.co/labs/plan)
 - **One-click Google Colab notebook:** [Open in Google Colab](https://colab.research.google.com/github/founden-bot/labweave-mcp/blob/main/examples/ai_finding_to_wet_lab_budget.ipynb)
@@ -67,7 +77,7 @@ Labweave focuses on **AI-accelerated research**: connecting computational-biolog
 | Spatial transcriptomics | 10x Visium HD / Xenium / NanoString CosMx + H&E imaging | $2,500 to $8,500 / slide or capture area | 3 to 6 weeks | [Spatial Pricing Guide](https://labweave.co/blog/spatial-transcriptomics-cost?utm_source=pypi) |
 
 - **Free account (`$0`)**: Run unlimited AI validation plans, bookmark labs, and save your first validation plan at [labweave.co/labs/plan](https://labweave.co/labs/plan?utm_source=pypi).
-- **Pro (`$19/mo` or `$190/yr`)**: Unlimited saved validation plans + one-click Word (`.doc`) and Excel (`.csv`) grant-budget exports across all 33 cost calculators, 44 published rate sheets, and 281 commercial CRO shortlists ([Start Pro](https://labweave.co/pricing?utm_source=pypi#plans)).
+- **Pro (`$19/mo` or `$190/yr`)**: Unlimited saved validation plans + one-click Word (`.doc`) and Excel (`.csv`) grant-budget exports across all 33 cost calculators, 44 published rate sheets, and commercial lab shortlists ([Start Pro](https://labweave.co/pricing?utm_source=pypi#plans)).
 - **Lab Team (`$59/mo` or `$590/yr`)**: Everything in Pro + read-only share links for PIs, lab managers, and procurement review ([Start Lab Team](https://labweave.co/pricing?utm_source=pypi#plans)).
 
 ## Tools
@@ -76,6 +86,7 @@ Labweave focuses on **AI-accelerated research**: connecting computational-biolog
 | --- | --- | --- |
 | `find_commercial_labs` | Contract research labs (CROs) by kind of work and place, with the services, prices, turnaround times and quality standards each prints on its own site | Which CROs run patch clamp studies in Europe? |
 | `compare_lab_prices` | What university, institute and commercial labs publish as prices for one kind of experiment | What does bulk RNA-seq cost per sample for an outside lab? |
+| `look_up_instrument_prices` | New purchase prices, used asking prices and service costs where available | What are typical asking prices for a used GC-MS system? |
 | `find_research_groups` | Labs, researchers and institutions by what they work on and where | Find academic research groups in Massachusetts that use CRISPR screens, for a collaboration. |
 | `list_validation_requests` | Published computational findings whose authors write that they still need testing in a lab | Which published kinase predictions still need wet-lab testing? |
 | `prepare_quote_request` | A link to Labweave's quote form with your brief filled in. You check it and send it yourself | Get me quotes for H&E on 40 FFPE mouse liver blocks. |
@@ -175,13 +186,13 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 
 ## Free Workspace & Self-Serve Pro / Lab Team Plans
 
-- **Free (no account required):** Run the [AI Experiment Validation Planner](https://labweave.co/labs/plan), compare [281 US & European contract labs](https://labweave.co/labs/compare), use all [33 experiment cost calculators](https://labweave.co/labs/cost-calculator), and query the keyless MCP server (`https://labweave.co/api/mcp`).
+- **Free (no account required):** Run the [AI Experiment Validation Planner](https://labweave.co/labs/plan), compare [contract labs and core facilities](https://labweave.co/labs/compare), use all [33 experiment cost calculators](https://labweave.co/labs/cost-calculator), and query the keyless MCP server (`https://labweave.co/api/mcp`).
 - **Free account (instant signup, no card):** Save your first AI validation plan plus unlimited lab and researcher shortlists across sessions.
 - **Pro ($19/mo or $190/yr):** Unlimited saved validation plans plus one-click Word (`.doc`) and Excel (`.csv`) grant-ready exports across saved plans, all 33 cost calculators, all 44 rate sheets, side-by-side lab comparisons, and journal finder shortlists.
 - **Lab Team ($59/mo or $590/yr):** Everything in Pro plus read-only share links for PIs, lab managers, and procurement ([Pricing](https://labweave.co/pricing#plans)).
 
 
-## Q1 2027 Commercial CRO Directory (306 US & European Labs)
+## Q1 2027 Commercial CRO Directory (306 labs worldwide)
 
 - Interactive filterable directory (pricing indications, stated turnaround, GLP/GMP/ISO standards, accepted samples, and mutual-consent quote matching): https://labweave.co/labs/commercial?utm_source=github
 - Open CSV & JSON dataset (CC BY 4.0, 306 CROs across 14 experiment areas): https://doi.org/10.5281/zenodo.25668798

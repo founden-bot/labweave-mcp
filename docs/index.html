@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Q1 2027 AI-to-Wet-Lab Validation &amp; Pricing Estimator | Labweave</title>
-  <meta name="description" content="Estimate Q1 2027 wet-lab validation budgets for AI-accelerated research across 306 US and European commercial CROs and university core facilities, with real instrument stacks and published prices.">
+  <meta name="description" content="Estimate Q1 2027 wet-lab validation budgets for AI-accelerated research across commercial labs and university core facilities using published price examples.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -24,7 +24,7 @@
     h1 { font-size:clamp(28px,4vw,40px); line-height:1.15; letter-spacing:-0.02em; margin:28px 0 12px; }
     .lead { font-size:17px; color:var(--muted); max-width:740px; margin:0 0 24px; }
     .panel { background:var(--subtle); border:1px solid var(--border); border-radius:14px; padding:20px; margin:24px 0; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:16px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:14px; margin-top:16px; }
     .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px; display:flex; flex-direction:column; gap:8px; }
     .card h3 { margin:0; font-size:16px; }
     .meta { font-size:13px; color:var(--muted); }
@@ -60,9 +60,10 @@
 
     <h1>Q1 2027 AI-Accelerated Research: Wet-Lab Stack &amp; Budget Estimator</h1>
     <p class="lead">
-      Turn an AI prediction, computational biology hypothesis, or Q1 2027 grant plan into concrete wet-lab budgets backed by <strong>306 US and European commercial CROs</strong> and published university core facility rate sheets, including the instruments and workflows each lab runs together.
+      Estimate research costs using core facility rates and commercial lab prices. Check the equipment and materials a lab works with before requesting a quote.
     </p>
 
+    <p><a href="#commercial">See commercial lab prices and download the free data</a></p>
     <section class="panel" aria-label="Interactive budget estimator">
       <div class="controls">
         <div>
@@ -161,6 +162,17 @@
       </div>
     </section>
 
+    <section class="panel" aria-labelledby="commercial-prices" id="commercial">
+      <h2 id="commercial-prices">Commercial lab prices</h2>
+      <p>Of 306 labs listed on 27 December 2026, 52 had at least one published rate, 111 had turnaround information and 114 described the materials or equipment they work with. A lab can appear in more than one count.</p>
+      <p>For proton NMR, NuMega Resonance Labs listed $53 per sample for routine work. Process NMR Associates listed $95 per sample without interpretation. Check what each rate covers before comparing costs.</p>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="https://labweave.co/labs/commercial?utm_source=github_pages&amp;utm_medium=estimator&amp;utm_campaign=cro_comparison">Compare commercial labs</a>
+        <a class="btn btn-outline" href="nmr-lab-prices-2026-12-27.csv" download>NMR example (CSV)</a>
+        <a class="btn btn-outline" href="commercial-lab-prices-2026-12-27.json" download>Price examples (JSON)</a>
+      </div>
+      <p>These files are free to use with attribution under CC BY 4.0. For the full provider list, see the archive under DOI 10.5281/zenodo.25668798. <a href="https://labweave.co/pricing?utm_source=github_pages&amp;utm_medium=estimator&amp;utm_campaign=cro_comparison#plans">Compare plans for custom exports</a> or see <a href="https://labweave.co/labs/for-providers?utm_source=github_pages">information for providers</a>.</p>
+    </section>
     <footer class="footer">
       <span>Operated by O-mega Enterprise, Inc. (Labweave) · <a href="https://labweave.co/labs/compare?utm_source=github_pages">Compare 44 experiments</a> · <a href="https://github.com/founden-bot/labweave-mcp">GitHub repository</a></span>
       <span>Data licensed CC BY 4.0 · Source URLs attached to every rate</span>
@@ -250,17 +262,7 @@
     update();
   </script>
 
-<section style="margin-top:28px;padding:20px 22px;border:1px solid #d6e2f5;border-radius:14px;background:#ffffff">
-  <h2 style="margin:0 0 8px;font-size:20px;color:#0b2a4a">Q1 2027 Commercial CRO Directory (306 US &amp; European Labs)</h2>
-  <p style="margin:0 0 12px;color:#1b2340;line-height:1.5">Compare 306 verified commercial contract research laboratories across 14 experiment areas (52 with published direct prices, 111 with stated turnaround times, 95 with GLP/GMP/ISO/CLIA standards). Send one structured brief for free mutual-consent matching (brief shared only with labs you approve; direct quotes, you keep 100% of IP).</p>
-  <p style="margin:0 0 14px;display:flex;flex-wrap:wrap;gap:10px">
-    <a href="https://labweave.co/labs/commercial?utm_source=github_pages&utm_medium=estimator&utm_campaign=q1_2027_cro_directory" style="display:inline-block;padding:9px 14px;border-radius:999px;background:#004be6;color:#ffffff;text-decoration:none;font-weight:600">Explore all 306 commercial CROs</a>
-    <a href="https://labweave.co/labs/commercial?utm_source=github_pages&utm_medium=estimator&utm_campaign=q1_2027_cro_directory#quotes" style="display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid #d6e2f5;color:#0b2a4a;text-decoration:none;font-weight:600">Request mutual-consent quotes (free)</a>
-    <a href="https://doi.org/10.5281/zenodo.25668798" style="display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid #d6e2f5;color:#0b2a4a;text-decoration:none;font-weight:600">Open CSV/JSON dataset (Zenodo DOI)</a>
-    <a href="https://labweave.co/labs/for-providers?utm_source=github_pages&utm_medium=estimator&utm_campaign=q1_2027_cro_directory" style="display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid #d6e2f5;color:#0b2a4a;text-decoration:none;font-weight:600">Commercial CRO referral terms</a>
-  </p>
-  <img src="q1-2027-cro-directory-306.png" alt="Labweave Q1 2027 Commercial CRO Directory: 306 US and European labs across 14 experiment areas" style="width:100%;height:auto;border-radius:10px;border:1px solid #d6e2f5" />
-</section>
+
 
 </body>
 </html>

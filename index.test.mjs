@@ -14,16 +14,21 @@ const send = message => child.stdin.write(JSON.stringify({jsonrpc: "2.0", ...mes
 const ask = (method, params = {}) => new Promise(done => { waiting.set(++id, done); send({id, method, params}) })
 const call = async (name, args) => { const {result} = await ask("tools/call", {name, arguments: args}); assert.ok(!result.isError, JSON.stringify(result).slice(0, 300)); return result.structuredContent }
 
-test("starts and lists its five tools, all read-only", async () => {
+test("starts and lists all six tools, all read-only", async () => {
   const {result} = await ask("initialize", {protocolVersion: "2025-06-18", capabilities: {}, clientInfo: {name: "test", version: "1"}})
   assert.equal(result.serverInfo.name, "labweave")
   send({method: "notifications/initialized"})
   const {tools} = (await ask("tools/list")).result
-  assert.deepEqual(tools.map(t => t.name).sort(), ["compare_lab_prices", "find_commercial_labs", "find_research_groups", "list_validation_requests", "prepare_quote_request"])
+  assert.deepEqual(tools.map(t => t.name).sort(), ["compare_lab_prices", "find_commercial_labs", "find_research_groups", "list_validation_requests", "look_up_instrument_prices", "prepare_quote_request"])
   assert.ok(tools.every(t => t.annotations.readOnlyHint))
 })
 test("finds contract labs", async () => assert.ok((await call("find_commercial_labs", {service: "Electrophysiology"})).found > 0))
 test("compares published prices", async () => assert.ok((await call("compare_lab_prices", {kind: "Bulk RNA-seq"})).facilities_found > 0))
+test("looks up instrument prices", async () => {
+  const answer = await call("look_up_instrument_prices", {instrument: "GC-MS"})
+  assert.equal(answer.instruments[0].name, "GC-MS system")
+  assert.ok(answer.instruments[0].asked_for_a_used_one.length > 0)
+})
 test("finds research groups", async () => assert.ok((await call("find_research_groups", {concepts: [["cryo-EM"]], place: "Massachusetts"})).found > 0))
 test("lists findings that need a lab", async () => assert.ok((await call("list_validation_requests", {})).found > 0))
 test("prepares a request and sends nothing", async () => {

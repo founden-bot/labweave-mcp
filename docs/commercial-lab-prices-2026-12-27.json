@@ -1,0 +1,4159 @@
+{
+  "dataset": "Commercial research lab pricing and coverage",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "directory": "https://labweave.co/labs/commercial?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+  "coverage": {
+    "labs": 306,
+    "regions": {
+      "us": 158,
+      "europe": 129,
+      "other": 18,
+      "unknown": 1
+    },
+    "with_price": 52,
+    "with_timing": 111,
+    "with_capabilities": 114
+  },
+  "checked": {
+    "capabilities": "2026-12-25",
+    "profile_offers": "2026-12-26"
+  },
+  "methodology": [
+    "Counts cover distinct providers in each group. A provider can appear in more than one group.",
+    "Each group shows one listed rate from each of the first six priced providers in directory order, or fewer if fewer publish a price. Use the directory for other providers.",
+    "Amounts and terms are as printed. A rate applies to the named service, unit and customer tier. It is not a project quote. Missing prices and turnaround times are unknown.",
+    "Works with describes the provider, not a guarantee of acceptance for every service. Confirm the scope with the lab.",
+    "This is a dated snapshot. A price example may appear in more than one group. Check the cited service and source date before budgeting."
+  ],
+  "services": [
+    {
+      "service": "animal-studies",
+      "work": "xenograft, efficacy and other animal studies",
+      "labs": 42,
+      "with_price": 3,
+      "with_timing": 8,
+      "directory": "https://labweave.co/labs/commercial/animal-studies?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "transcure-bioservices",
+          "lab": "TransCure bioServices",
+          "country": "France",
+          "works_with": [
+            "mouse",
+            "human cell lines",
+            "patient-derived tumors"
+          ],
+          "turnaround": "8 weeks from study start to report, for Immune Engagement Study Package",
+          "rate": {
+            "service": "Immune Engagement Study Package",
+            "amount": "€15,000",
+            "unit": "per study package",
+            "suffix": " (package of four study groups)",
+            "checked": "2026-12-26",
+            "source": "transcurebioservices.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/animal-studies#transcure-bioservices"
+        },
+        {
+          "id": "bestgene",
+          "lab": "BestGene",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Fly line, gene at a chosen spot (PhiC31), balanced",
+            "amount": "$346",
+            "unit": "per construct",
+            "checked": "2026-12-24",
+            "source": "thebestgene.com/ServicesAndPricingPage.do"
+          },
+          "citation": "https://labweave.co/labs/commercial/animal-studies#bestgene"
+        },
+        {
+          "id": "genoway",
+          "lab": "genOway",
+          "country": "France",
+          "works_with": [
+            "animals",
+            "cells",
+            "mouse",
+            "rat",
+            "cell lines"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "3R for Research catalog mouse models",
+            "amount": "€50",
+            "unit": "per animal",
+            "suffix": ", for universities",
+            "checked": "2026-12-26",
+            "source": "genoway.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/animal-studies#genoway"
+        }
+      ]
+    },
+    {
+      "service": "cell-line-engineering",
+      "work": "CRISPR-edited and other engineered cell lines",
+      "labs": 23,
+      "with_price": 1,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/cell-line-engineering?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "vectorbuilder",
+          "lab": "VectorBuilder",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "AAV, not purified, 250 microliters",
+            "amount": "$449",
+            "unit": "per virus",
+            "checked": "2026-12-24",
+            "source": "en.vectorbuilder.com/products-services/service/aav-packaging.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/cell-line-engineering#vectorbuilder"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "work": "sequencing and genomics",
+      "labs": 46,
+      "with_price": 13,
+      "with_timing": 24,
+      "directory": "https://labweave.co/labs/commercial/sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 business days (estimate), for Bacterial genome sequencing (up to 7 Mb)",
+          "rate": {
+            "service": "Bacterial genome sequencing (up to 7 Mb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#eurofins-genomics"
+        },
+        {
+          "id": "functional-biosciences",
+          "lab": "Functional Biosciences",
+          "country": "United States",
+          "works_with": [
+            "purified DNA",
+            "crude PCR product",
+            "plasmid DNA",
+            "glycerol stocks",
+            "bacterial colonies on agar plates",
+            "pelleted cultures",
+            "genomic DNA",
+            "96-well plates",
+            "individual samples",
+            "strip tubes"
+          ],
+          "turnaround": "normally 24 hours if received by 4:00pm, for Individual Samples",
+          "rate": {
+            "service": "Sanger sequencing, individual sample",
+            "amount": "$7",
+            "unit": "per reaction",
+            "checked": "2026-12-22",
+            "source": "functionalbio.com/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#functional-biosciences"
+        },
+        {
+          "id": "lexogen",
+          "lab": "Lexogen",
+          "country": "Austria",
+          "works_with": [
+            "cells",
+            "tissues",
+            "organoids",
+            "lysates",
+            "purified nucleic acids",
+            "prepared libraries",
+            "FFPE curls"
+          ],
+          "turnaround": "4 to 6 weeks for Lexogen NGS Services packages",
+          "rate": {
+            "service": "Basic 3' mRNA-seq service package",
+            "amount": "€80",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "lexogen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#lexogen"
+        },
+        {
+          "id": "microbesng",
+          "lab": "MicrobesNG",
+          "country": "United Kingdom",
+          "works_with": [
+            "microbial DNA",
+            "bacterial strains",
+            "other bacteria"
+          ],
+          "turnaround": "3 to 5 weeks for the short-read service",
+          "rate": {
+            "service": "Short-read whole-genome sequencing",
+            "amount": "£75",
+            "unit": "per sample, base price (volume discounts from 31 samples)",
+            "checked": "2026-12-22",
+            "source": "microbesng.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#microbesng"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "RNA-seq results in 3 days",
+          "rate": {
+            "service": "RNA-seq with analysis",
+            "amount": "$50 academic, $80 industry",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "plasmidsaurus.com/rna-seq"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#plasmidsaurus"
+        },
+        {
+          "id": "poochon",
+          "lab": "Poochon Scientific",
+          "country": "United States",
+          "works_with": [
+            "primary cells",
+            "cultured cells",
+            "PBMCs",
+            "tissues",
+            "protein mixtures",
+            "body fluids",
+            "FFPE blocks"
+          ],
+          "turnaround": "24 hours (whole plasmids), for Whole plasmid sequencing (Nanopore)",
+          "rate": {
+            "service": "Whole plasmid sequencing (Nanopore)",
+            "amount": "$15",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "poochonscientific.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing#poochon"
+        }
+      ]
+    },
+    {
+      "service": "genes-plasmids-mrna",
+      "work": "genes, plasmids and custom mRNA",
+      "labs": 14,
+      "with_price": 6,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/genes-plasmids-mrna?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "bio-basic",
+          "lab": "Bio Basic",
+          "country": "Canada",
+          "works_with": [],
+          "turnaround": "15 to 20 days for 500 bp to 3 kb genes",
+          "rate": {
+            "service": "Gene up to 500 base pairs",
+            "amount": "$99",
+            "unit": "per gene",
+            "checked": "2026-12-24",
+            "source": "biobasic.com/genes-pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#bio-basic"
+        },
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 to 4 business days, for Gene fragments (100 to 500 bp)",
+          "rate": {
+            "service": "Plasmid prep, midi, 100 to 300 micrograms",
+            "amount": "$100",
+            "unit": "per prep",
+            "checked": "2026-12-24",
+            "source": "eurofinsgenomics.com/en/products/gene-synthesis/plasmid-prep"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#eurofins-genomics"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Gene synthesis",
+            "amount": "$59",
+            "suffix": " (gene synthesis, unit not printed)",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#quintara"
+        },
+        {
+          "id": "synbio-technologies",
+          "lab": "Synbio Technologies",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Gene, 251 to 1,500 base pairs",
+            "amount": "$0.20",
+            "unit": "per base pair",
+            "checked": "2026-12-24",
+            "source": "synbio-tech.com/whole-gene-synthesis"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#synbio-technologies"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Gene fragment, 500 to 1,800 base pairs",
+            "amount": "7 cents",
+            "unit": "per base pair",
+            "checked": "2026-12-24",
+            "source": "jp.twistbioscience.com/products/genes"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#twist-bioscience"
+        },
+        {
+          "id": "vectorbuilder",
+          "lab": "VectorBuilder",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Plasmid prep, midi, over 100 micrograms",
+            "amount": "$99",
+            "unit": "per prep",
+            "checked": "2026-12-24",
+            "source": "en.vectorbuilder.com/products-services/service/plasmid-dna-preparation.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna#vectorbuilder"
+        }
+      ]
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "work": "proteomics, metabolomics and mass spectrometry",
+      "labs": 40,
+      "with_price": 5,
+      "with_timing": 11,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "lipotype",
+          "lab": "Lipotype",
+          "country": "Germany",
+          "works_with": [
+            "blood plasma",
+            "cells",
+            "tissues",
+            "organelles",
+            "bacteria",
+            "yeast",
+            "body fluids",
+            "tape stripped skin"
+          ],
+          "turnaround": "6 weeks for standard human plasma lipidomics",
+          "rate": {
+            "service": "Standard human plasma lipidomics, 16 lipid classes",
+            "amount": "€349",
+            "unit": "per sample, 25 or more",
+            "checked": "2026-12-24",
+            "source": "lipotype.com/shop"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics#lipotype"
+        },
+        {
+          "id": "ms-bioworks",
+          "lab": "MS Bioworks",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "About 2 weeks typical for proteome screening",
+          "rate": {
+            "service": "Proteome screening",
+            "amount": "$260.41",
+            "unit": "per well",
+            "checked": "2026-12-26",
+            "source": "msbioworks.com/proteomic-screening"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics#ms-bioworks"
+        },
+        {
+          "id": "proteome-factory",
+          "lab": "Proteome Factory",
+          "country": "Germany",
+          "works_with": [
+            "purified protein",
+            "gel bands and spots",
+            "plasma and serum"
+          ],
+          "turnaround": "7 to 10 business days, for Protein identification, short gradient",
+          "rate": {
+            "service": "Intact mass analysis",
+            "amount": "from 360 EUR",
+            "unit": "per sample, from 10 samples",
+            "checked": "2026-12-26",
+            "source": "proteome-factory.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics#proteome-factory"
+        },
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "ELISA in duplicate",
+            "amount": "$90",
+            "unit": "per sample, 30 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics#dash-bio"
+        },
+        {
+          "id": "metabonet",
+          "lab": "Metabonet",
+          "country": "Latvia",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Lipid profiling, over 300 species, cells or biofluids",
+            "amount": "€150",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "metabonet.com/prices"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics#metabonet"
+        }
+      ]
+    },
+    {
+      "service": "histology-spatial",
+      "work": "histology, immunohistochemistry and spatial biology",
+      "labs": 27,
+      "with_price": 3,
+      "with_timing": 6,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ihisto",
+          "lab": "iHisto",
+          "country": "United States",
+          "works_with": [
+            "FFPE tissue",
+            "frozen tissue"
+          ],
+          "turnaround": "About 10 business days after project confirmation, rush options on feasibility review",
+          "rate": {
+            "service": "H&E staining",
+            "amount": "$6",
+            "unit": "per slide (regular slide)",
+            "checked": "2026-12-22",
+            "source": "ihisto.io/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial#ihisto"
+        },
+        {
+          "id": "vitrovivo-biotech",
+          "lab": "VitroVivo Biotech",
+          "country": "United States",
+          "works_with": [
+            "FFPE tissue",
+            "frozen tissue",
+            "tissue samples"
+          ],
+          "turnaround": "4 to 7 days for IHC services",
+          "rate": {
+            "service": "Hematoxylin and Eosin (H&E) staining",
+            "amount": "$4.60",
+            "unit": "per slide (starting price)",
+            "suffix": " (staining only, not sectioning)",
+            "checked": "2026-12-26",
+            "source": "vitrovivo.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial#vitrovivo-biotech"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "10x Genomics Atera whole transcriptome analysis",
+            "amount": "$16,000",
+            "unit": "per slide",
+            "checked": "2026-12-22",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial#psomagen"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "work": "antibody discovery and protein production",
+      "labs": 57,
+      "with_price": 10,
+      "with_timing": 17,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "2 to 3 weeks, for Expression",
+          "rate": {
+            "service": "Expression",
+            "amount": "$49",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#adaptyv-bio"
+        },
+        {
+          "id": "chempep",
+          "lab": "ChemPep",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "About 3 to 4 weeks",
+          "rate": {
+            "service": "Peptide, over 95% pure, 5 mg",
+            "amount": "$35.17",
+            "unit": "per amino acid",
+            "checked": "2026-12-24",
+            "source": "chempep.com/custom-peptide-price-estimation"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#chempep"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "5 to 8 business days, for Binder conformational stability (nanoDSF or dye, purified)",
+          "rate": {
+            "service": "Binder conformational stability (nanoDSF or dye, purified)",
+            "amount": "$134",
+            "unit": "per binder",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#ginkgo-bioworks"
+        },
+        {
+          "id": "lifetein",
+          "lab": "LifeTein",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "2 to 3 weeks for purified peptides",
+          "rate": {
+            "service": "Peptide, over 95% pure, 1 to 4 mg",
+            "amount": "$11.56",
+            "unit": "per amino acid",
+            "checked": "2026-12-24",
+            "source": "lifetein.com/peptide-synthesis-services.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#lifetein"
+        },
+        {
+          "id": "promab",
+          "lab": "ProMab Biotechnologies",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 weeks for a mouse monoclonal antibody",
+          "rate": {
+            "service": "Mouse monoclonal antibody, 2 cell lines",
+            "amount": "from $6,995",
+            "unit": "per project",
+            "checked": "2026-12-24",
+            "source": "promab.com/mouse-monoclonal-antibodies"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#promab"
+        },
+        {
+          "id": "proteogenix",
+          "lab": "ProteoGenix",
+          "country": "France",
+          "works_with": [
+            "antigen",
+            "amino acid sequences",
+            "DNA sequences",
+            "recombinant proteins",
+            "E. coli",
+            "yeast",
+            "insect cells",
+            "mammalian cells"
+          ],
+          "turnaround": "3 weeks, for AI antibody design with wet-lab validation",
+          "rate": {
+            "service": "Custom polyclonal antibody production",
+            "amount": "€310",
+            "suffix": " (polyclonal, starting price)",
+            "checked": "2026-12-26",
+            "source": "proteogenix.science"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins#proteogenix"
+        }
+      ]
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "work": "compound screening, medicinal chemistry and ADME testing",
+      "labs": 37,
+      "with_price": 2,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "LC-MS bioanalysis, one analyte",
+            "amount": "$90",
+            "unit": "per sample, 30 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#dash-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "ADME-One Tier 1 ADME with AI PK projection",
+            "amount": "$199",
+            "unit": "per compound",
+            "suffix": " (five-assay ADME panel)",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry#ginkgo-bioworks"
+        }
+      ]
+    },
+    {
+      "service": "structure-binding",
+      "work": "crystal and protein structures and binding measurements",
+      "labs": 30,
+      "with_price": 3,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/structure-binding?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "3 to 4 weeks, for Binding (includes expression)",
+          "rate": {
+            "service": "Binding (includes expression)",
+            "amount": "$99",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding#adaptyv-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "5 to 8 business days, for Binder hit screen (single-point BLI, includes expression)",
+          "rate": {
+            "service": "Binder hit screen (single-point BLI, includes expression)",
+            "amount": "$57",
+            "unit": "per binder",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding#ginkgo-bioworks"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "From 3 business days, for KD affinity determination by SPR",
+          "rate": {
+            "service": "KD affinity determination by SPR",
+            "amount": "$80",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "twistbioscience.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding#twist-bioscience"
+        }
+      ]
+    },
+    {
+      "service": "organoids-primary-cells",
+      "work": "organoid, iPSC and primary human cell assays",
+      "labs": 22,
+      "with_price": 0,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/organoids-primary-cells?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "human-tissue-blood-samples",
+      "work": "human tissue, blood and other samples for research",
+      "labs": 17,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/human-tissue-blood-samples?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "electrophysiology",
+      "work": "patch clamp, ion channel and other electrophysiology",
+      "labs": 14,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/electrophysiology?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "materials-testing",
+      "work": "materials analysis, mechanical testing and failure analysis",
+      "labs": 40,
+      "with_price": 11,
+      "with_timing": 10,
+      "directory": "https://labweave.co/labs/commercial/materials-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "geller-microanalytical",
+          "lab": "Geller MicroAnalytical Laboratory",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "Normally 1 week after receipt of samples",
+          "rate": {
+            "service": "Metallography sample preparation",
+            "amount": "$275",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "gellermicro.com/price-48-OP3.0-8RevQ.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#geller-microanalytical"
+        },
+        {
+          "id": "hazen-research",
+          "lab": "Hazen Research",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "15 to 20 business days for routine non-radiochemistry analyses",
+          "rate": {
+            "service": "Semi-quantitative XRD",
+            "amount": "$300",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "hazenresearch.com/sites/default/files/hazen_analytical_fee_schedule_july_2026.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#hazen-research"
+        },
+        {
+          "id": "lorad-chemical",
+          "lab": "Lorad Chemical",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "4 to 5 business days for 1 to 3 XRD samples",
+          "rate": {
+            "service": "Powder XRD, 1 to 3 samples",
+            "amount": "$115",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "loradchemical.com/services/x-ray-diffraction"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#lorad-chemical"
+        },
+        {
+          "id": "midwest-microlab",
+          "lab": "Midwest Microlab",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "3 to 4 business days",
+          "rate": {
+            "service": "CHN analysis, single",
+            "amount": "$43",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "midwestmicrolab.com/price-and-quote"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#midwest-microlab"
+        },
+        {
+          "id": "process-nmr-associates",
+          "lab": "Process NMR Associates",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "3 to 5 business days",
+          "rate": {
+            "service": "Proton (1H) NMR, no interpretation",
+            "amount": "$95",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "process-nmr.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#process-nmr-associates"
+        },
+        {
+          "id": "measurlabs",
+          "lab": "Measurlabs",
+          "country": "Finland",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Tensile test of rigid plastics",
+            "amount": "€210",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "measurlabs.com/products/extrusion-moulded-plastics-tensile-test"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing#measurlabs"
+        }
+      ]
+    },
+    {
+      "service": "nanofabrication",
+      "work": "nanofabrication, MEMS and thin film work",
+      "labs": 32,
+      "with_price": 5,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/nanofabrication?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ufluidix",
+          "lab": "uFluidix",
+          "country": "Canada",
+          "works_with": [],
+          "turnaround": "two weeks for an example batch of 100 chips",
+          "rate": {
+            "service": "Single-layer microfluidic chip, example batch of 100",
+            "amount": "$60",
+            "unit": "per chip",
+            "checked": "2026-12-24",
+            "source": "ufluidix.com/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/nanofabrication#ufluidix"
+        },
+        {
+          "id": "chipfoundry",
+          "lab": "ChipFoundry",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Standard chipIgnite shuttle project",
+            "amount": "$14,950",
+            "unit": "per project",
+            "checked": "2026-12-24",
+            "source": "chipfoundry.io/commercial-terms"
+          },
+          "citation": "https://labweave.co/labs/commercial/nanofabrication#chipfoundry"
+        },
+        {
+          "id": "hicomp",
+          "lab": "HiComp",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "PDMS chip setup package: mask and SU-8 master",
+            "amount": "$1,500",
+            "unit": "one-time",
+            "checked": "2026-12-24",
+            "source": "hicomp.us/pdms"
+          },
+          "citation": "https://labweave.co/labs/commercial/nanofabrication#hicomp"
+        },
+        {
+          "id": "ihp-solutions",
+          "lab": "IHP",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SGB25RH multi-project wafer area",
+            "amount": "€3050",
+            "unit": "per mm2",
+            "checked": "2026-12-24",
+            "source": "ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/schedule-price-list"
+          },
+          "citation": "https://labweave.co/labs/commercial/nanofabrication#ihp-solutions"
+        },
+        {
+          "id": "wafer-space",
+          "lab": "wafer.space",
+          "country": "Singapore",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "1,000 chips of 1.94 x 2.53 mm, quarter slot",
+            "amount": "$3,000",
+            "unit": "per 1,000 chips",
+            "checked": "2026-12-24",
+            "source": "wafer.space"
+          },
+          "citation": "https://labweave.co/labs/commercial/nanofabrication#wafer-space"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "service": "sequencing",
+      "test": "rna-sequencing",
+      "work": "RNA sequencing",
+      "labs": 34,
+      "with_price": 8,
+      "with_timing": 16,
+      "directory": "https://labweave.co/labs/commercial/sequencing/rna-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "lexogen",
+          "lab": "Lexogen",
+          "country": "Austria",
+          "works_with": [
+            "cells",
+            "tissues",
+            "organoids",
+            "lysates",
+            "purified nucleic acids",
+            "prepared libraries",
+            "FFPE curls"
+          ],
+          "turnaround": "4 to 6 weeks, for Basic 3' mRNA-seq service package",
+          "rate": {
+            "service": "Basic 3' mRNA-seq service package",
+            "amount": "€80",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "lexogen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#lexogen"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "3 days (US or Europe), for RNA-Seq (3' counting), industry",
+          "rate": {
+            "service": "RNA-Seq (3' counting), industry",
+            "amount": "$80",
+            "unit": "per sample",
+            "suffix": ", for companies",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#plasmidsaurus"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": "5 to 10 business days, for Bulk RNA-seq",
+          "rate": {
+            "service": "Bulk RNA-seq",
+            "amount": "$129",
+            "suffix": " (read depth not stated)",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#quintara"
+        },
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for Illumina RNA-seq, mRNA enrichment, 25M paired-end reads",
+          "rate": {
+            "service": "Illumina RNA-seq, mRNA enrichment, 25M paired-end reads",
+            "amount": "$160",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#seqcenter"
+        },
+        {
+          "id": "seqcoast-genomics",
+          "lab": "SeqCoast Genomics",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 business days",
+          "rate": {
+            "service": "Messenger RNA-seq, 25 million reads",
+            "amount": "$164",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "seqcoast.com/order-now"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#seqcoast-genomics"
+        },
+        {
+          "id": "atlas-biolabs",
+          "lab": "Atlas Biolabs",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Messenger RNA-seq, 30 million read pairs",
+            "amount": "€289",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "app.atlasbiolabs.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/rna-sequencing#atlas-biolabs"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "single-cell-sequencing",
+      "work": "single-cell sequencing",
+      "labs": 16,
+      "with_price": 0,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/sequencing/single-cell-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "sequencing",
+      "test": "whole-genome-sequencing",
+      "work": "whole genome sequencing",
+      "labs": 29,
+      "with_price": 9,
+      "with_timing": 14,
+      "directory": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 business days (estimate), for Bacterial genome sequencing (up to 7 Mb)",
+          "rate": {
+            "service": "Bacterial genome sequencing (up to 7 Mb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#eurofins-genomics"
+        },
+        {
+          "id": "microbesng",
+          "lab": "MicrobesNG",
+          "country": "United Kingdom",
+          "works_with": [
+            "microbial DNA",
+            "bacterial strains",
+            "other bacteria"
+          ],
+          "turnaround": "3 to 5 weeks, for Short-read whole-genome sequencing",
+          "rate": {
+            "service": "Short-read whole-genome sequencing",
+            "amount": "£75",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "microbesng.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#microbesng"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "1 business day, for Bacterial Genome Sequencing, Standard (<7 Mb, ONT)",
+          "rate": {
+            "service": "Bacterial Genome Sequencing, Standard (<7 Mb, ONT)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#plasmidsaurus"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": "1 to 2 business days (under 6 Mb), for Bacterial genome sequencing, small (1 to 6 Mb)",
+          "rate": {
+            "service": "Bacterial genome sequencing, small (1 to 6 Mb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#psomagen"
+        },
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for Illumina WGS, mouse/human 30x",
+          "rate": {
+            "service": "Illumina WGS, mouse/human 30x",
+            "amount": "$500",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#seqcenter"
+        },
+        {
+          "id": "seqcoast-genomics",
+          "lab": "SeqCoast Genomics",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 business days",
+          "rate": {
+            "service": "Illumina genome sequencing, 1 Gbp",
+            "amount": "$109",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "seqcoast.com/order-now"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-genome-sequencing#seqcoast-genomics"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "exome-sequencing",
+      "work": "exome sequencing",
+      "labs": 16,
+      "with_price": 1,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/sequencing/exome-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for Illumina Whole Exome Sequencing",
+          "rate": {
+            "service": "Illumina Whole Exome Sequencing",
+            "amount": "$320",
+            "unit": "per sample (starting price)",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/exome-sequencing#seqcenter"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "microbiome-sequencing",
+      "work": "microbiome sequencing",
+      "labs": 18,
+      "with_price": 6,
+      "with_timing": 11,
+      "directory": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "microbesng",
+          "lab": "MicrobesNG",
+          "country": "United Kingdom",
+          "works_with": [
+            "microbial DNA",
+            "bacterial strains",
+            "other bacteria"
+          ],
+          "turnaround": "3 to 5 weeks, for Metagenomics Scout",
+          "rate": {
+            "service": "Metagenomics Scout",
+            "amount": "£99",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "microbesng.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#microbesng"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "1 business day, for Microbiome 16S Amplification & Sequencing, Standard",
+          "rate": {
+            "service": "Microbiome 16S Amplification & Sequencing, Standard",
+            "amount": "$45",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#plasmidsaurus"
+        },
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for 16S/ITS amplicon sequencing",
+          "rate": {
+            "service": "16S/ITS amplicon sequencing",
+            "amount": "$45",
+            "unit": "per sample (starting price)",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#seqcenter"
+        },
+        {
+          "id": "seqcoast-genomics",
+          "lab": "SeqCoast Genomics",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 business days",
+          "rate": {
+            "service": "16S V3/V4 sequencing, 20 thousand reads",
+            "amount": "$43",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "seqcoast.com/order-now"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#seqcoast-genomics"
+        },
+        {
+          "id": "mr-dna",
+          "lab": "MR DNA (Molecular Research LP)",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "environmental samples",
+            "biological samples"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Amplicon sequencing, 1 to 20 assays",
+            "amount": "$85",
+            "unit": "per assay",
+            "checked": "2026-12-26",
+            "source": "mrdnalab.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#mr-dna"
+        },
+        {
+          "id": "starseq",
+          "lab": "StarSEQ",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "16S sequencing and analysis, 96 samples",
+            "amount": "€47.08",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "starseq.com/16s-microbiome-sequencing"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/microbiome-sequencing#starseq"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "long-read-sequencing",
+      "work": "long-read sequencing (PacBio and Oxford Nanopore)",
+      "labs": 15,
+      "with_price": 4,
+      "with_timing": 10,
+      "directory": "https://labweave.co/labs/commercial/sequencing/long-read-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 to 4 business days, for Custom nanopore sequencing (library construction and sequencing)",
+          "rate": {
+            "service": "Custom nanopore sequencing (library construction and sequencing)",
+            "amount": "$500",
+            "unit": "per sample",
+            "suffix": " (up to 1 Gb of raw data)",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/long-read-sequencing#eurofins-genomics"
+        },
+        {
+          "id": "microbesng",
+          "lab": "MicrobesNG",
+          "country": "United Kingdom",
+          "works_with": [
+            "microbial DNA",
+            "bacterial strains",
+            "other bacteria"
+          ],
+          "turnaround": "2 to 3 weeks, for Long-read whole-genome sequencing",
+          "rate": {
+            "service": "Long-read whole-genome sequencing",
+            "amount": "£85",
+            "unit": "per sample",
+            "suffix": " (bacterial genome, Nanopore, 50X)",
+            "checked": "2026-12-26",
+            "source": "microbesng.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/long-read-sequencing#microbesng"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": "1 business day (whole plasmids), for Whole plasmid sequencing, small (1 to 30 kb)",
+          "rate": {
+            "service": "Whole plasmid sequencing, small (1 to 30 kb)",
+            "amount": "$15",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/long-read-sequencing#psomagen"
+        },
+        {
+          "id": "seqcoast-genomics",
+          "lab": "SeqCoast Genomics",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 business days",
+          "rate": {
+            "service": "Nanopore sequencing, 600 Mbp",
+            "amount": "$175",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "seqcoast.com/order-now"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/long-read-sequencing#seqcoast-genomics"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "sanger-sequencing",
+      "work": "Sanger sequencing",
+      "labs": 11,
+      "with_price": 4,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/sequencing/sanger-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "next day, data by 12:00 pm, for Sanger sequencing reaction (tube)",
+          "rate": {
+            "service": "Sanger sequencing reaction (tube)",
+            "amount": "$9.30",
+            "unit": "per reaction",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/sanger-sequencing#eurofins-genomics"
+        },
+        {
+          "id": "functional-biosciences",
+          "lab": "Functional Biosciences",
+          "country": "United States",
+          "works_with": [
+            "purified DNA",
+            "crude PCR product",
+            "plasmid DNA",
+            "glycerol stocks",
+            "bacterial colonies on agar plates",
+            "pelleted cultures",
+            "genomic DNA",
+            "96-well plates",
+            "individual samples",
+            "strip tubes"
+          ],
+          "turnaround": "normally 24 hours if received by 4:00pm, for Individual Samples",
+          "rate": {
+            "service": "Individual Samples",
+            "amount": "$7",
+            "unit": "per reaction",
+            "checked": "2026-12-26",
+            "source": "functionalbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/sanger-sequencing#functional-biosciences"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": "16 to 24 hours, for Sanger sequencing with prepaid EZ-Seq labels",
+          "rate": {
+            "service": "Sanger sequencing with prepaid EZ-Seq labels",
+            "amount": "$3.50",
+            "unit": "per reaction",
+            "checked": "2026-12-26",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/sanger-sequencing#psomagen"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": "overnight, for Sanger Sequencing",
+          "rate": {
+            "service": "Sanger Sequencing",
+            "amount": "$4",
+            "unit": "per sample (starting price)",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/sanger-sequencing#quintara"
+        }
+      ]
+    },
+    {
+      "service": "histology-spatial",
+      "test": "spatial-transcriptomics",
+      "work": "spatial transcriptomics",
+      "labs": 11,
+      "with_price": 1,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/spatial-transcriptomics?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "10x Genomics Atera whole transcriptome analysis",
+            "amount": "$16,000",
+            "unit": "per slide",
+            "checked": "2026-12-22",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial/spatial-transcriptomics#psomagen"
+        }
+      ]
+    },
+    {
+      "service": "histology-spatial",
+      "test": "histology-services",
+      "work": "histology",
+      "labs": 23,
+      "with_price": 2,
+      "with_timing": 6,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/histology-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ihisto",
+          "lab": "iHisto",
+          "country": "United States",
+          "works_with": [
+            "FFPE tissue",
+            "frozen tissue"
+          ],
+          "turnaround": "about 10 business days, for H&E staining",
+          "rate": {
+            "service": "H&E staining",
+            "amount": "$6",
+            "unit": "per regular slide",
+            "suffix": " (staining only, not sectioning)",
+            "checked": "2026-12-26",
+            "source": "ihisto.io"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial/histology-services#ihisto"
+        },
+        {
+          "id": "vitrovivo-biotech",
+          "lab": "VitroVivo Biotech",
+          "country": "United States",
+          "works_with": [
+            "FFPE tissue",
+            "frozen tissue",
+            "tissue samples"
+          ],
+          "turnaround": "3 to 5 days, for Hematoxylin and Eosin (H&E) staining",
+          "rate": {
+            "service": "Hematoxylin and Eosin (H&E) staining",
+            "amount": "$4.60",
+            "unit": "per slide (starting price)",
+            "suffix": " (staining only, not sectioning)",
+            "checked": "2026-12-26",
+            "source": "vitrovivo.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial/histology-services#vitrovivo-biotech"
+        }
+      ]
+    },
+    {
+      "service": "histology-spatial",
+      "test": "immunohistochemistry-services",
+      "work": "immunohistochemistry (IHC)",
+      "labs": 21,
+      "with_price": 1,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/immunohistochemistry-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ihisto",
+          "lab": "iHisto",
+          "country": "United States",
+          "works_with": [
+            "FFPE tissue",
+            "frozen tissue"
+          ],
+          "turnaround": "about 10 business days, for Immunohistochemistry (IHC) staining, manual",
+          "rate": {
+            "service": "Immunohistochemistry (IHC) staining, manual",
+            "amount": "$46",
+            "unit": "per regular slide",
+            "checked": "2026-12-26",
+            "source": "ihisto.io"
+          },
+          "citation": "https://labweave.co/labs/commercial/histology-spatial/immunohistochemistry-services#ihisto"
+        }
+      ]
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "proteomics-services",
+      "work": "proteomics",
+      "labs": 21,
+      "with_price": 2,
+      "with_timing": 8,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/proteomics-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ms-bioworks",
+          "lab": "MS Bioworks",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "2 weeks, for Deep proteome screening (96-well plate)",
+          "rate": {
+            "service": "Data independent acquisition (DIA) quantitative proteomics",
+            "amount": "$1,000",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "msbioworks.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/proteomics-services#ms-bioworks"
+        },
+        {
+          "id": "proteome-factory",
+          "lab": "Proteome Factory",
+          "country": "Germany",
+          "works_with": [
+            "purified protein",
+            "gel bands and spots",
+            "plasma and serum"
+          ],
+          "turnaround": "7 to 10 business days, for Protein identification, short gradient",
+          "rate": {
+            "service": "Protein identification, short gradient",
+            "amount": "€225",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "proteome-factory.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/proteomics-services#proteome-factory"
+        }
+      ]
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "metabolomics-lipidomics",
+      "work": "metabolomics and lipidomics",
+      "labs": 9,
+      "with_price": 2,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/metabolomics-lipidomics?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "lipotype",
+          "lab": "Lipotype",
+          "country": "Germany",
+          "works_with": [
+            "blood plasma",
+            "cells",
+            "tissues",
+            "organelles",
+            "bacteria",
+            "yeast",
+            "body fluids",
+            "tape stripped skin"
+          ],
+          "turnaround": "6 weeks, for Standard Human Plasma Lipidomics",
+          "rate": {
+            "service": "Standard Human Plasma Lipidomics",
+            "amount": "€349",
+            "unit": "per sample",
+            "suffix": ", for universities",
+            "checked": "2026-12-26",
+            "source": "lipotype.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/metabolomics-lipidomics#lipotype"
+        },
+        {
+          "id": "metabonet",
+          "lab": "Metabonet",
+          "country": "Latvia",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Lipid profiling, over 300 species, cells or biofluids",
+            "amount": "€150",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "metabonet.com/prices"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/metabolomics-lipidomics#metabonet"
+        }
+      ]
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "peptide-mapping",
+      "work": "peptide mapping of proteins and antibodies",
+      "labs": 10,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/peptide-mapping?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "glycan-analysis",
+      "work": "glycan and glycosylation analysis of biologics",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/glycan-analysis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "protein-characterization",
+      "work": "protein characterization (intact mass, peptide mapping, modifications)",
+      "labs": 12,
+      "with_price": 2,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/protein-characterization?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "proteome-factory",
+          "lab": "Proteome Factory",
+          "country": "Germany",
+          "works_with": [
+            "purified protein",
+            "gel bands and spots",
+            "plasma and serum"
+          ],
+          "turnaround": "7 to 10 business days for protein identification, about 10 for intact mass",
+          "rate": {
+            "service": "Intact mass analysis",
+            "amount": "from 360 EUR",
+            "unit": "per sample, from 10 samples",
+            "checked": "2026-12-26",
+            "source": "proteome-factory.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/protein-characterization#proteome-factory"
+        },
+        {
+          "id": "ms-bioworks",
+          "lab": "MS Bioworks",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Protein-Works: protein identification, sequence confirmation or intact mass",
+            "amount": "from $650",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "msbioworks.com/services/protein-works"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/protein-characterization#ms-bioworks"
+        }
+      ]
+    },
+    {
+      "service": "organoids-primary-cells",
+      "test": "ipsc-services",
+      "work": "work on induced pluripotent stem cells (iPSCs)",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/organoids-primary-cells/ipsc-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "xenograft-efficacy-studies",
+      "work": "xenograft and other animal efficacy studies",
+      "labs": 21,
+      "with_price": 1,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/xenograft-efficacy-studies?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "transcure-bioservices",
+          "lab": "TransCure bioServices",
+          "country": "France",
+          "works_with": [
+            "mouse",
+            "human cell lines",
+            "patient-derived tumors"
+          ],
+          "turnaround": "8 weeks from study start to report, for Immune Engagement Study Package",
+          "rate": {
+            "service": "Immune Engagement Study Package",
+            "amount": "€15,000",
+            "unit": "per study package",
+            "suffix": " (package of four study groups)",
+            "checked": "2026-12-26",
+            "source": "transcurebioservices.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/animal-studies/xenograft-efficacy-studies#transcure-bioservices"
+        }
+      ]
+    },
+    {
+      "service": "animal-studies",
+      "test": "knockout-mice",
+      "work": "knockout and other engineered mice",
+      "labs": 7,
+      "with_price": 1,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/knockout-mice?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "genoway",
+          "lab": "genOway",
+          "country": "France",
+          "works_with": [
+            "animals",
+            "cells",
+            "mouse",
+            "rat",
+            "cell lines"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "3R for Research catalog mouse models",
+            "amount": "€50",
+            "unit": "per animal",
+            "suffix": ", for universities",
+            "checked": "2026-12-26",
+            "source": "genoway.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/animal-studies/knockout-mice#genoway"
+        }
+      ]
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "pk-adme-bioanalysis",
+      "work": "PK, ADME and bioanalysis",
+      "labs": 27,
+      "with_price": 2,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/pk-adme-bioanalysis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "LC-MS bioanalysis, one analyte",
+            "amount": "$90",
+            "unit": "per sample, 30 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/pk-adme-bioanalysis#dash-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "ADME-One Tier 1 ADME with AI PK projection",
+            "amount": "$199",
+            "unit": "per compound",
+            "suffix": " (five-assay ADME panel)",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/pk-adme-bioanalysis#ginkgo-bioworks"
+        }
+      ]
+    },
+    {
+      "service": "animal-studies",
+      "test": "toxicology",
+      "work": "toxicology studies",
+      "labs": 25,
+      "with_price": 0,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/toxicology?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "antibody-discovery",
+      "work": "antibody discovery, humanization and engineering",
+      "labs": 13,
+      "with_price": 0,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-discovery?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "adc-bioconjugation-cros",
+      "work": "antibody-drug conjugate (ADC) development and bioconjugation",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/adc-bioconjugation-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "custom-antibodies",
+      "work": "custom antibodies",
+      "labs": 21,
+      "with_price": 4,
+      "with_timing": 13,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/custom-antibodies?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "promab",
+          "lab": "ProMab Biotechnologies",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "14 weeks for a mouse monoclonal antibody",
+          "rate": {
+            "service": "Mouse monoclonal antibody, 2 cell lines",
+            "amount": "from $6,995",
+            "unit": "per project",
+            "checked": "2026-12-24",
+            "source": "promab.com/mouse-monoclonal-antibodies"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/custom-antibodies#promab"
+        },
+        {
+          "id": "proteogenix",
+          "lab": "ProteoGenix",
+          "country": "France",
+          "works_with": [
+            "antigen",
+            "amino acid sequences",
+            "DNA sequences",
+            "recombinant proteins",
+            "E. coli",
+            "yeast",
+            "insect cells",
+            "mammalian cells"
+          ],
+          "turnaround": "28 days, for Custom polyclonal antibody production",
+          "rate": {
+            "service": "Custom polyclonal antibody production",
+            "amount": "€310",
+            "suffix": " (polyclonal, starting price)",
+            "checked": "2026-12-26",
+            "source": "proteogenix.science"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/custom-antibodies#proteogenix"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": "as fast as 2 weeks, for HTP recombinant antibody expression",
+          "rate": {
+            "service": "HTP recombinant antibody expression",
+            "amount": "$159",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/custom-antibodies#quintara"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "From 10 business days, for Antibody production, HEK293 (starting price)",
+          "rate": {
+            "service": "Antibody production, HEK293 (starting price)",
+            "amount": "$127",
+            "unit": "per antibody",
+            "checked": "2026-12-26",
+            "source": "twistbioscience.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/custom-antibodies#twist-bioscience"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "protein-expression",
+      "work": "protein expression and purification",
+      "labs": 17,
+      "with_price": 2,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/protein-expression?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "2 to 3 weeks, for Expression",
+          "rate": {
+            "service": "Expression",
+            "amount": "$49",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/protein-expression#adaptyv-bio"
+        },
+        {
+          "id": "proteogenix",
+          "lab": "ProteoGenix",
+          "country": "France",
+          "works_with": [
+            "antigen",
+            "amino acid sequences",
+            "DNA sequences",
+            "recombinant proteins",
+            "E. coli",
+            "yeast",
+            "insect cells",
+            "mammalian cells"
+          ],
+          "turnaround": "2 to 4 weeks, by system, for Recombinant protein expression",
+          "rate": {
+            "service": "Recombinant protein expression",
+            "amount": "€256",
+            "suffix": " (starting price, custom project)",
+            "checked": "2026-12-26",
+            "source": "proteogenix.science"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/protein-expression#proteogenix"
+        }
+      ]
+    },
+    {
+      "service": "structure-binding",
+      "test": "binding-assays",
+      "work": "binding assays such as SPR and BLI",
+      "labs": 14,
+      "with_price": 3,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/structure-binding/binding-assays?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "3 to 4 weeks, for Binding (includes expression)",
+          "rate": {
+            "service": "Binding (includes expression)",
+            "amount": "$99",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding/binding-assays#adaptyv-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "5 to 8 business days, for Binder hit screen (single-point BLI, includes expression)",
+          "rate": {
+            "service": "Binder hit screen (single-point BLI, includes expression)",
+            "amount": "$57",
+            "unit": "per binder",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding/binding-assays#ginkgo-bioworks"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "From 3 business days, for KD affinity determination by SPR",
+          "rate": {
+            "service": "KD affinity determination by SPR",
+            "amount": "$80",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "twistbioscience.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/structure-binding/binding-assays#twist-bioscience"
+        }
+      ]
+    },
+    {
+      "service": "structure-binding",
+      "test": "protein-structure",
+      "work": "protein structures by cryo-EM and X-ray crystallography",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/structure-binding/protein-structure?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "structure-binding",
+      "test": "small-molecule-crystal-structure",
+      "work": "small-molecule crystal structures (single-crystal X-ray and MicroED)",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/structure-binding/small-molecule-crystal-structure?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "compound-screening",
+      "work": "compound screening",
+      "labs": 17,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/compound-screening?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "custom-synthesis",
+      "work": "custom synthesis and medicinal chemistry",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/custom-synthesis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "genes-plasmids-mrna",
+      "test": "gene-synthesis",
+      "work": "gene synthesis",
+      "labs": 10,
+      "with_price": 6,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "bio-basic",
+          "lab": "Bio Basic",
+          "country": "Canada",
+          "works_with": [],
+          "turnaround": "15 to 20 days for 500 bp to 3 kb genes",
+          "rate": {
+            "service": "Gene up to 500 base pairs",
+            "amount": "$99",
+            "unit": "per gene",
+            "checked": "2026-12-24",
+            "source": "biobasic.com/genes-pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#bio-basic"
+        },
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 to 4 business days, for Gene fragments (100 to 500 bp)",
+          "rate": {
+            "service": "Gene fragments (100 to 500 bp)",
+            "amount": "$50",
+            "unit": "per fragment",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#eurofins-genomics"
+        },
+        {
+          "id": "proteogenix",
+          "lab": "ProteoGenix",
+          "country": "France",
+          "works_with": [
+            "antigen",
+            "amino acid sequences",
+            "DNA sequences",
+            "recombinant proteins",
+            "E. coli",
+            "yeast",
+            "insect cells",
+            "mammalian cells"
+          ],
+          "turnaround": "5 business days, for Custom gene synthesis",
+          "rate": {
+            "service": "Custom gene synthesis",
+            "amount": "€0.14",
+            "unit": "per bp",
+            "checked": "2026-12-26",
+            "source": "proteogenix.science"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#proteogenix"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "2 to 4 working days for a gene fragment",
+          "rate": {
+            "service": "Gene fragment, 500 to 1,800 base pairs",
+            "amount": "7 cents",
+            "unit": "per base pair",
+            "checked": "2026-12-24",
+            "source": "jp.twistbioscience.com/products/genes"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#twist-bioscience"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Gene synthesis",
+            "amount": "$59",
+            "suffix": " (gene synthesis, unit not printed)",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#quintara"
+        },
+        {
+          "id": "synbio-technologies",
+          "lab": "Synbio Technologies",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Gene, 251 to 1,500 base pairs",
+            "amount": "$0.20",
+            "unit": "per base pair",
+            "checked": "2026-12-24",
+            "source": "synbio-tech.com/whole-gene-synthesis"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/gene-synthesis#synbio-technologies"
+        }
+      ]
+    },
+    {
+      "service": "genes-plasmids-mrna",
+      "test": "mrna-synthesis",
+      "work": "custom mRNA",
+      "labs": 7,
+      "with_price": 1,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/genes-plasmids-mrna/mrna-synthesis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Custom mRNA, 100 micrograms",
+            "amount": "$825",
+            "unit": "per batch",
+            "checked": "2026-12-24",
+            "source": "eurofinsgenomics.com/en/products/gene-synthesis/ivt-mrna"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/mrna-synthesis#eurofins-genomics"
+        }
+      ]
+    },
+    {
+      "service": "electrophysiology",
+      "test": "herg-cardiac-safety",
+      "work": "hERG and cardiac safety testing",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/electrophysiology/herg-cardiac-safety?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "electrophysiology",
+      "test": "ion-channel-screening",
+      "work": "ion channel screening and patch clamp",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/electrophysiology/ion-channel-screening?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "electrophysiology",
+      "test": "neuron-electrophysiology",
+      "work": "neuron and brain slice electrophysiology",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/electrophysiology/neuron-electrophysiology?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "electrophysiology",
+      "test": "pain-research-cros",
+      "work": "pain studies and pain electrophysiology",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/electrophysiology/pain-research-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "neurotoxicity-testing",
+      "work": "neurotoxicity and seizure liability testing",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/neurotoxicity-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "humanized-mouse-models",
+      "work": "humanized mouse models",
+      "labs": 11,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/humanized-mouse-models?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "pdx-model-cros",
+      "work": "patient-derived xenograft (PDX) tumor studies",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/pdx-model-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "genetic-toxicology",
+      "work": "genetic toxicology testing",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/genetic-toxicology?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "animal-studies",
+      "test": "zebrafish-cros",
+      "work": "zebrafish toxicity, efficacy and disease model studies",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/animal-studies/zebrafish-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "cell-line-engineering",
+      "test": "stable-cell-line-development",
+      "work": "stable cell line development",
+      "labs": 14,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/cell-line-engineering/stable-cell-line-development?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "cell-line-engineering",
+      "test": "crispr-cell-line-engineering",
+      "work": "CRISPR-edited cell lines",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/cell-line-engineering/crispr-cell-line-engineering?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "cell-line-engineering",
+      "test": "viral-vector-production",
+      "work": "custom AAV and lentivirus production",
+      "labs": 9,
+      "with_price": 1,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/cell-line-engineering/viral-vector-production?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "vectorbuilder",
+          "lab": "VectorBuilder",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "6 to 12 days for a virus that is not purified",
+          "rate": {
+            "service": "AAV, not purified, 250 microliters",
+            "amount": "$449",
+            "unit": "per virus",
+            "checked": "2026-12-24",
+            "source": "en.vectorbuilder.com/products-services/service/aav-packaging.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/cell-line-engineering/viral-vector-production#vectorbuilder"
+        }
+      ]
+    },
+    {
+      "service": "genes-plasmids-mrna",
+      "test": "plasmid-dna-prep",
+      "work": "plasmid DNA preparation",
+      "labs": 8,
+      "with_price": 3,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/genes-plasmids-mrna/plasmid-dna-prep?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Plasmid prep, midi, 100 to 300 micrograms",
+            "amount": "$100",
+            "unit": "per prep",
+            "checked": "2026-12-24",
+            "source": "eurofinsgenomics.com/en/products/gene-synthesis/plasmid-prep"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/plasmid-dna-prep#eurofins-genomics"
+        },
+        {
+          "id": "functional-biosciences",
+          "lab": "Functional Biosciences",
+          "country": "United States",
+          "works_with": [
+            "purified DNA",
+            "crude PCR product",
+            "plasmid DNA",
+            "glycerol stocks",
+            "bacterial colonies on agar plates",
+            "pelleted cultures",
+            "genomic DNA",
+            "96-well plates",
+            "individual samples",
+            "strip tubes"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Plasmid Purification - No Sequencing (individual)",
+            "amount": "$8",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "functionalbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/plasmid-dna-prep#functional-biosciences"
+        },
+        {
+          "id": "vectorbuilder",
+          "lab": "VectorBuilder",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Plasmid prep, midi, over 100 micrograms",
+            "amount": "$99",
+            "unit": "per prep",
+            "checked": "2026-12-24",
+            "source": "en.vectorbuilder.com/products-services/service/plasmid-dna-preparation.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/genes-plasmids-mrna/plasmid-dna-prep#vectorbuilder"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "peptide-synthesis",
+      "work": "custom peptide synthesis",
+      "labs": 16,
+      "with_price": 4,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/peptide-synthesis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "chempep",
+          "lab": "ChemPep",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "About 3 to 4 weeks",
+          "rate": {
+            "service": "Peptide, over 95% pure, 5 mg",
+            "amount": "$35.17",
+            "unit": "per amino acid",
+            "checked": "2026-12-24",
+            "source": "chempep.com/custom-peptide-price-estimation"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/peptide-synthesis#chempep"
+        },
+        {
+          "id": "lifetein",
+          "lab": "LifeTein",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "2 to 3 weeks for purified peptides",
+          "rate": {
+            "service": "Peptide, over 95% pure, 1 to 4 mg",
+            "amount": "$11.56",
+            "unit": "per amino acid",
+            "checked": "2026-12-24",
+            "source": "lifetein.com/peptide-synthesis-services.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/peptide-synthesis#lifetein"
+        },
+        {
+          "id": "proteogenix",
+          "lab": "ProteoGenix",
+          "country": "France",
+          "works_with": [
+            "antigen",
+            "amino acid sequences",
+            "DNA sequences",
+            "recombinant proteins",
+            "E. coli",
+            "yeast",
+            "insect cells",
+            "mammalian cells"
+          ],
+          "turnaround": "10 business days, for Custom peptide synthesis",
+          "rate": {
+            "service": "Custom peptide synthesis",
+            "amount": "€1.66",
+            "unit": "per amino acid",
+            "checked": "2026-12-26",
+            "source": "proteogenix.science"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/peptide-synthesis#proteogenix"
+        },
+        {
+          "id": "biopeptide",
+          "lab": "Biopeptide Co., Inc.",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Custom peptide synthesis",
+            "amount": "$300.00",
+            "unit": "minimum charge per purchase",
+            "checked": "2026-12-26",
+            "source": "biopeptide.com/peptide-synthesis"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/peptide-synthesis#biopeptide"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "antibody-sequencing",
+      "work": "antibody sequencing",
+      "labs": 7,
+      "with_price": 1,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "synbio-technologies",
+          "lab": "Synbio Technologies",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "5 business days for a standard hybridoma",
+          "rate": {
+            "service": "Hybridoma antibody sequencing",
+            "amount": "from $700",
+            "unit": "per hybridoma",
+            "checked": "2026-12-24",
+            "source": "synbio-tech.com/hybridoma-cells-antibody-sequencing"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-sequencing#synbio-technologies"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "epitope-mapping",
+      "work": "antibody epitope mapping",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/epitope-mapping?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "antibody-developability-testing",
+      "work": "antibody developability testing",
+      "labs": 8,
+      "with_price": 3,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-developability-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "2 to 3 weeks, for Thermostability (includes expression)",
+          "rate": {
+            "service": "Thermostability (includes expression)",
+            "amount": "$99",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-developability-testing#adaptyv-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "5 to 8 business days, for Binder conformational stability (nanoDSF or dye, purified)",
+          "rate": {
+            "service": "Binder conformational stability (nanoDSF or dye, purified)",
+            "amount": "$134",
+            "unit": "per binder",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-developability-testing#ginkgo-bioworks"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "2 to 5 business days, for Thermostability (nanoDSF)",
+          "rate": {
+            "service": "Thermostability (nanoDSF)",
+            "amount": "$40",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "twistbioscience.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/antibody-developability-testing#twist-bioscience"
+        }
+      ]
+    },
+    {
+      "service": "antibodies-proteins",
+      "test": "ai-protein-testing",
+      "work": "wet-lab testing of AI-designed proteins and antibodies",
+      "labs": 8,
+      "with_price": 3,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/antibodies-proteins/ai-protein-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "adaptyv-bio",
+          "lab": "Adaptyv Bio",
+          "country": "Switzerland",
+          "works_with": [
+            "protein sequences",
+            "designed protein variants",
+            "cell-free systems",
+            "E. coli",
+            "yeast"
+          ],
+          "turnaround": "3 to 4 weeks, for Binding (includes expression)",
+          "rate": {
+            "service": "Binding (includes expression)",
+            "amount": "$99",
+            "unit": "per protein",
+            "checked": "2026-12-26",
+            "source": "adaptyvbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/ai-protein-testing#adaptyv-bio"
+        },
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "5 to 8 business days, for Binder hit screen (single-point BLI, includes expression)",
+          "rate": {
+            "service": "Binder hit screen (single-point BLI, includes expression)",
+            "amount": "$57",
+            "unit": "per binder",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/ai-protein-testing#ginkgo-bioworks"
+        },
+        {
+          "id": "twist-bioscience",
+          "lab": "Twist Bioscience",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "human cell lines",
+            "CHO cells",
+            "cell-free systems",
+            "96-well",
+            "384-well"
+          ],
+          "turnaround": "2 to 5 business days, for Thermostability (nanoDSF)",
+          "rate": {
+            "service": "Thermostability (nanoDSF)",
+            "amount": "$40",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "twistbioscience.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/antibodies-proteins/ai-protein-testing#twist-bioscience"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "nmr-testing-labs",
+      "work": "NMR and mass spectrometry of small molecules, polymers and unknown samples",
+      "labs": 12,
+      "with_price": 2,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/nmr-testing-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "numega-resonance-labs",
+          "lab": "NuMega Resonance Labs",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "24 hours for routine H-1 and P-31 NMR",
+          "rate": {
+            "service": "H-1 NMR, routine",
+            "amount": "$53",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "numegalabs.com/pricing.html"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/nmr-testing-labs#numega-resonance-labs"
+        },
+        {
+          "id": "process-nmr-associates",
+          "lab": "Process NMR Associates",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "3 to 5 business days",
+          "rate": {
+            "service": "Proton (1H) NMR, no interpretation",
+            "amount": "$95",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "process-nmr.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/nmr-testing-labs#process-nmr-associates"
+        }
+      ]
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "bioanalysis-cros",
+      "work": "bioanalysis of drug levels in samples",
+      "labs": 13,
+      "with_price": 1,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/bioanalysis-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "LC-MS bioanalysis, one analyte",
+            "amount": "$90",
+            "unit": "per sample, 30 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/bioanalysis-cros#dash-bio"
+        }
+      ]
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "in-vitro-adme-testing",
+      "work": "in vitro ADME testing",
+      "labs": 10,
+      "with_price": 1,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/in-vitro-adme-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "ADME-One Tier 1 ADME with AI PK projection",
+            "amount": "$199",
+            "unit": "per compound",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/in-vitro-adme-testing#ginkgo-bioworks"
+        }
+      ]
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "kinase-profiling",
+      "work": "kinase profiling and selectivity panels",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/kinase-profiling?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "protac-molecular-glue-cros",
+      "work": "testing of PROTACs and molecular glues (targeted protein degradation)",
+      "labs": 11,
+      "with_price": 0,
+      "with_timing": 3,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/protac-molecular-glue-cros?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "screening-medicinal-chemistry",
+      "test": "fragment-screening",
+      "work": "fragment screening and fragment-based drug discovery",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/screening-medicinal-chemistry/fragment-screening?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "organoids-primary-cells",
+      "test": "organoid-assays",
+      "work": "organoid and 3D tissue model assays",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/organoids-primary-cells/organoid-assays?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "organoids-primary-cells",
+      "test": "immune-cell-function-assays",
+      "work": "immune cell function assays",
+      "labs": 10,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/organoids-primary-cells/immune-cell-function-assays?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "olink-proteomics",
+      "work": "Olink protein biomarker profiling",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/olink-proteomics?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "histology-spatial",
+      "test": "digital-pathology-image-analysis",
+      "work": "digital pathology and tissue image analysis",
+      "labs": 12,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/digital-pathology-image-analysis?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "histology-spatial",
+      "test": "rnascope-in-situ-hybridization",
+      "work": "RNAscope and in situ hybridization",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/rnascope-in-situ-hybridization?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "sequencing",
+      "test": "bacterial-genome-sequencing",
+      "work": "bacterial and microbial genome sequencing",
+      "labs": 11,
+      "with_price": 5,
+      "with_timing": 7,
+      "directory": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "2 business days (estimate), for Bacterial genome sequencing (up to 7 Mb)",
+          "rate": {
+            "service": "Bacterial genome sequencing (up to 7 Mb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing#eurofins-genomics"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "1 business day, for Bacterial Genome Sequencing, Standard (<7 Mb, ONT)",
+          "rate": {
+            "service": "Bacterial Genome Sequencing, Standard (<7 Mb, ONT)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing#plasmidsaurus"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": "1 to 2 business days (under 6 Mb), for Bacterial genome sequencing, small (1 to 6 Mb)",
+          "rate": {
+            "service": "Bacterial genome sequencing, small (1 to 6 Mb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing#psomagen"
+        },
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for Illumina WGS, 200 Mbp (bacterial genomes under 5 Mb)",
+          "rate": {
+            "service": "Illumina WGS, 200 Mbp (bacterial genomes under 5 Mb)",
+            "amount": "$65",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing#seqcenter"
+        },
+        {
+          "id": "mr-dna",
+          "lab": "MR DNA (Molecular Research LP)",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "environmental samples",
+            "biological samples"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Low-coverage bacterial genome sequencing",
+            "amount": "$500",
+            "unit": "per genome, starting at",
+            "checked": "2026-12-26",
+            "source": "mrdnalab.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/bacterial-genome-sequencing#mr-dna"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "shotgun-metagenomics",
+      "work": "shotgun metagenomic sequencing",
+      "labs": 15,
+      "with_price": 3,
+      "with_timing": 9,
+      "directory": "https://labweave.co/labs/commercial/sequencing/shotgun-metagenomics?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "microbesng",
+          "lab": "MicrobesNG",
+          "country": "United Kingdom",
+          "works_with": [
+            "microbial DNA",
+            "bacterial strains",
+            "other bacteria"
+          ],
+          "turnaround": "3 to 5 weeks, for Metagenomics Scout",
+          "rate": {
+            "service": "Metagenomics Scout",
+            "amount": "£99",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "microbesng.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/shotgun-metagenomics#microbesng"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "6-8 business days, for Shotgun Metagenomics, Standard (2 Gb)",
+          "rate": {
+            "service": "Shotgun Metagenomics, Standard (2 Gb)",
+            "amount": "$90",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/shotgun-metagenomics#plasmidsaurus"
+        },
+        {
+          "id": "seqcenter",
+          "lab": "SeqCenter",
+          "country": "United States",
+          "works_with": [
+            "DNA",
+            "RNA",
+            "cell pellets",
+            "agar plate cultures"
+          ],
+          "turnaround": "within 2 weeks of sample receipt, for Shotgun Metagenomics",
+          "rate": {
+            "service": "Shotgun Metagenomics",
+            "amount": "$145",
+            "unit": "per sample (starting price)",
+            "checked": "2026-12-26",
+            "source": "seqcenter.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/shotgun-metagenomics#seqcenter"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "whole-plasmid-sequencing",
+      "work": "whole plasmid sequencing",
+      "labs": 9,
+      "with_price": 6,
+      "with_timing": 6,
+      "directory": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "eurofins-genomics",
+          "lab": "Eurofins Genomics",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR amplicons",
+            "bacterial genomic DNA",
+            "AAV DNA",
+            "colonies and liquid culture",
+            "96-well plates",
+            "tubes"
+          ],
+          "turnaround": "1 business day from receipt, for Whole plasmid sequencing (Nanopore), standard size 2.5 to 25 kb",
+          "rate": {
+            "service": "Whole plasmid sequencing (Nanopore), standard size 2.5 to 25 kb",
+            "amount": "$15",
+            "unit": "per plasmid",
+            "checked": "2026-12-26",
+            "source": "eurofinsgenomics.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#eurofins-genomics"
+        },
+        {
+          "id": "plasmidsaurus",
+          "lab": "Plasmidsaurus",
+          "country": null,
+          "works_with": [
+            "purified total RNA",
+            "preserved cells",
+            "cell pellets",
+            "genomic DNA",
+            "purified plasmid",
+            "bacterial colonies",
+            "PCR amplicons"
+          ],
+          "turnaround": "under 1 day, for Whole Plasmid Sequencing, Standard (<25 kb)",
+          "rate": {
+            "service": "Whole Plasmid Sequencing, Standard (<25 kb)",
+            "amount": "$15",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "plasmidsaurus.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#plasmidsaurus"
+        },
+        {
+          "id": "poochon",
+          "lab": "Poochon Scientific",
+          "country": "United States",
+          "works_with": [
+            "primary cells",
+            "cultured cells",
+            "PBMCs",
+            "tissues",
+            "protein mixtures",
+            "body fluids",
+            "FFPE blocks"
+          ],
+          "turnaround": "24 hours (whole plasmids), for Whole plasmid sequencing (Nanopore)",
+          "rate": {
+            "service": "Whole plasmid sequencing (Nanopore)",
+            "amount": "$15",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "poochonscientific.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#poochon"
+        },
+        {
+          "id": "psomagen",
+          "lab": "Psomagen",
+          "country": "United States",
+          "works_with": [
+            "plasmid DNA",
+            "PCR products",
+            "BACs",
+            "bacterial genomic DNA"
+          ],
+          "turnaround": "1 business day (whole plasmids), for Whole plasmid sequencing, small (1 to 30 kb)",
+          "rate": {
+            "service": "Whole plasmid sequencing, small (1 to 30 kb)",
+            "amount": "$15",
+            "unit": "per sample",
+            "checked": "2026-12-26",
+            "source": "psomagen.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#psomagen"
+        },
+        {
+          "id": "quintara",
+          "lab": "Quintara Biosciences",
+          "country": "United States",
+          "works_with": [
+            "tissue",
+            "cell pellets",
+            "purified RNA",
+            "plasmid DNA",
+            "PCR products",
+            "genomic DNA",
+            "bacterial cultures"
+          ],
+          "turnaround": "overnight, for Nanopore Whole Plasmid Sequencing",
+          "rate": {
+            "service": "Nanopore Whole Plasmid Sequencing",
+            "amount": "$4.99",
+            "unit": "per sample (starting price)",
+            "checked": "2026-12-26",
+            "source": "quintarabio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#quintara"
+        },
+        {
+          "id": "functional-biosciences",
+          "lab": "Functional Biosciences",
+          "country": "United States",
+          "works_with": [
+            "purified DNA",
+            "crude PCR product",
+            "plasmid DNA",
+            "glycerol stocks",
+            "bacterial colonies on agar plates",
+            "pelleted cultures",
+            "genomic DNA",
+            "96-well plates",
+            "individual samples",
+            "strip tubes"
+          ],
+          "turnaround": null,
+          "rate": {
+            "service": "Full Plasmid Sequencing",
+            "amount": "$14",
+            "unit": "per plasmid up to 25kb",
+            "checked": "2026-12-26",
+            "source": "functionalbio.com"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/whole-plasmid-sequencing#functional-biosciences"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "dna-methylation-sequencing",
+      "work": "DNA methylation sequencing and arrays",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/sequencing/dna-methylation-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "sequencing",
+      "test": "small-rna-sequencing",
+      "work": "small RNA and microRNA sequencing",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 5,
+      "directory": "https://labweave.co/labs/commercial/sequencing/small-rna-sequencing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "human-tissue-blood-samples",
+      "test": "human-tissue-suppliers",
+      "work": "human tissue samples for research",
+      "labs": 11,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/human-tissue-blood-samples/human-tissue-suppliers?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "human-tissue-blood-samples",
+      "test": "human-plasma-serum-suppliers",
+      "work": "human plasma and serum for research",
+      "labs": 12,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/human-tissue-blood-samples/human-plasma-serum-suppliers?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "human-tissue-blood-samples",
+      "test": "pbmc-blood-cell-suppliers",
+      "work": "PBMCs and other human blood cells",
+      "labs": 11,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/human-tissue-blood-samples/pbmc-blood-cell-suppliers?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "materials-testing",
+      "test": "extractables-leachables-testing",
+      "work": "extractables and leachables (E&L) testing",
+      "labs": 10,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/extractables-leachables-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "materials-testing",
+      "test": "elemental-analysis-labs",
+      "work": "elemental analysis (CHN, ICP, trace metals)",
+      "labs": 13,
+      "with_price": 3,
+      "with_timing": 4,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/elemental-analysis-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "midwest-microlab",
+          "lab": "Midwest Microlab",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "3 to 4 business days",
+          "rate": {
+            "service": "CHN analysis, single",
+            "amount": "$43",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "midwestmicrolab.com/price-and-quote"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/elemental-analysis-labs#midwest-microlab"
+        },
+        {
+          "id": "measurlabs",
+          "lab": "Measurlabs",
+          "country": "Finland",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "CHNOS elemental analysis",
+            "amount": "€175",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "measurlabs.com/products/chnos-analysis"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/elemental-analysis-labs#measurlabs"
+        },
+        {
+          "id": "revierlabor",
+          "lab": "revierlabor GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "XRF full metal analysis",
+            "amount": "€270",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "revierlabor.de/fileadmin/Resources/Public/pdf/Leistungsverzeichnis_Jan_2025.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/elemental-analysis-labs#revierlabor"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "failure-analysis-labs",
+      "work": "materials failure and fracture analysis",
+      "labs": 12,
+      "with_price": 4,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "revierlabor",
+          "lab": "revierlabor GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SEM-EDX, first spectrum with report",
+            "amount": "€330",
+            "unit": "per spectrum",
+            "checked": "2026-12-24",
+            "source": "revierlabor.de/fileadmin/Resources/Public/pdf/Leistungsverzeichnis_Jan_2025.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs#revierlabor"
+        },
+        {
+          "id": "test-metals",
+          "lab": "Test Metals",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Scanning electron microscopy",
+            "amount": "$275",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs#test-metals"
+        },
+        {
+          "id": "werkstoff-service",
+          "lab": "W.S. Werkstoff Service GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Microsection with mounting",
+            "amount": "€88",
+            "unit": "per specimen",
+            "checked": "2026-12-24",
+            "source": "werkstoff-service.de/wp-content/uploads/2026/03/Leistungsuebersicht_2026_W.S._Werkstoff_Service_GmbH.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs#werkstoff-service"
+        },
+        {
+          "id": "werkstoffpruefung-frank-berg",
+          "lab": "Werkstoffprüfung Dipl.-Ing. Frank Berg GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SEM and SEM-EDX examination",
+            "amount": "€200",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "werkstoffpruefung-gmbh.com/dokumente/PL-03-2026.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/failure-analysis-labs#werkstoffpruefung-frank-berg"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "metallurgical-testing-labs",
+      "work": "metal testing (tensile, hardness, metallography)",
+      "labs": 11,
+      "with_price": 5,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "geller-microanalytical",
+          "lab": "Geller MicroAnalytical Laboratory",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "Normally 1 week after receipt of samples",
+          "rate": {
+            "service": "Metallography sample preparation",
+            "amount": "$275",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "gellermicro.com/price-48-OP3.0-8RevQ.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs#geller-microanalytical"
+        },
+        {
+          "id": "revierlabor",
+          "lab": "revierlabor GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "XRF full metal analysis",
+            "amount": "€270",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "revierlabor.de/fileadmin/Resources/Public/pdf/Leistungsverzeichnis_Jan_2025.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs#revierlabor"
+        },
+        {
+          "id": "test-metals",
+          "lab": "Test Metals",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Grain size analysis (ASTM E112)",
+            "amount": "$175",
+            "unit": "per analysis",
+            "checked": "2026-12-24",
+            "source": "testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs#test-metals"
+        },
+        {
+          "id": "werkstoff-service",
+          "lab": "W.S. Werkstoff Service GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Tensile test at room temperature, DIN EN ISO 6892-1",
+            "amount": "€93",
+            "unit": "per specimen",
+            "checked": "2026-12-24",
+            "source": "werkstoff-service.de/wp-content/uploads/2026/03/Leistungsuebersicht_2026_W.S._Werkstoff_Service_GmbH.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs#werkstoff-service"
+        },
+        {
+          "id": "werkstoffpruefung-frank-berg",
+          "lab": "Werkstoffprüfung Dipl.-Ing. Frank Berg GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Tensile test up to 500 kN at room temperature",
+            "amount": "€35",
+            "unit": "per specimen",
+            "checked": "2026-12-24",
+            "source": "werkstoffpruefung-gmbh.com/dokumente/PL-03-2026.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/metallurgical-testing-labs#werkstoffpruefung-frank-berg"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "surface-analysis-xps",
+      "work": "surface analysis (XPS, Auger, SIMS)",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/surface-analysis-xps?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "materials-testing",
+      "test": "polymer-testing-labs",
+      "work": "polymer testing and deformulation",
+      "labs": 7,
+      "with_price": 2,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/polymer-testing-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "measurlabs",
+          "lab": "Measurlabs",
+          "country": "Finland",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Tensile test of rigid plastics",
+            "amount": "€210",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "measurlabs.com/products/extrusion-moulded-plastics-tensile-test"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/polymer-testing-labs#measurlabs"
+        },
+        {
+          "id": "test-metals",
+          "lab": "Test Metals",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "FTIR full validation of polymers",
+            "amount": "$250",
+            "unit": "per analysis",
+            "checked": "2026-12-24",
+            "source": "testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/polymer-testing-labs#test-metals"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "thermal-analysis-labs",
+      "work": "thermal analysis (DSC, TGA)",
+      "labs": 8,
+      "with_price": 1,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/thermal-analysis-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "measurlabs",
+          "lab": "Measurlabs",
+          "country": "Finland",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "DSC thermal analysis",
+            "amount": "€267",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "measurlabs.com/products/dsc-thermal-characterisation"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/thermal-analysis-labs#measurlabs"
+        }
+      ]
+    },
+    {
+      "service": "materials-testing",
+      "test": "xrd-analysis-labs",
+      "work": "X-ray diffraction (XRD) analysis",
+      "labs": 8,
+      "with_price": 2,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/xrd-analysis-labs?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "hazen-research",
+          "lab": "Hazen Research",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "15 to 20 business days for routine non-radiochemistry analyses",
+          "rate": {
+            "service": "Semi-quantitative XRD",
+            "amount": "$300",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "hazenresearch.com/sites/default/files/hazen_analytical_fee_schedule_july_2026.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/xrd-analysis-labs#hazen-research"
+        },
+        {
+          "id": "lorad-chemical",
+          "lab": "Lorad Chemical",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": "4 to 5 business days for 1 to 3 XRD samples",
+          "rate": {
+            "service": "Powder XRD, 1 to 3 samples",
+            "amount": "$115",
+            "unit": "per sample",
+            "checked": "2026-12-24",
+            "source": "loradchemical.com/services/x-ray-diffraction"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/xrd-analysis-labs#lorad-chemical"
+        }
+      ]
+    },
+    {
+      "service": "nanofabrication",
+      "test": "mems-foundries",
+      "work": "MEMS and microsystem fabrication",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/nanofabrication/mems-foundries?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "nanofabrication",
+      "test": "thin-film-deposition-companies",
+      "work": "thin film deposition and coating",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/nanofabrication/thin-film-deposition-companies?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "nanofabrication",
+      "test": "microfluidic-chip-makers",
+      "work": "custom microfluidic chip design and fabrication",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/nanofabrication/microfluidic-chip-makers?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "materials-testing",
+      "test": "electron-microscopy-services",
+      "work": "electron microscopy (SEM, TEM and SEM-EDX)",
+      "labs": 8,
+      "with_price": 4,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "revierlabor",
+          "lab": "revierlabor GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SEM-EDX, first spectrum with report",
+            "amount": "€330",
+            "unit": "per spectrum",
+            "checked": "2026-12-24",
+            "source": "revierlabor.de/fileadmin/Resources/Public/pdf/Leistungsverzeichnis_Jan_2025.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services#revierlabor"
+        },
+        {
+          "id": "test-metals",
+          "lab": "Test Metals",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "Scanning electron microscopy",
+            "amount": "$275",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "testmetals.com/_files/ugd/89ac51_904c30ef81224923be693231ac1683a4.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services#test-metals"
+        },
+        {
+          "id": "werkstoff-service",
+          "lab": "W.S. Werkstoff Service GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SEM with EDX",
+            "amount": "€288",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "werkstoff-service.de/wp-content/uploads/2026/03/Leistungsuebersicht_2026_W.S._Werkstoff_Service_GmbH.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services#werkstoff-service"
+        },
+        {
+          "id": "werkstoffpruefung-frank-berg",
+          "lab": "Werkstoffprüfung Dipl.-Ing. Frank Berg GmbH",
+          "country": "Germany",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "SEM and SEM-EDX examination",
+            "amount": "€200",
+            "unit": "per hour",
+            "checked": "2026-12-24",
+            "source": "werkstoffpruefung-gmbh.com/dokumente/PL-03-2026.pdf"
+          },
+          "citation": "https://labweave.co/labs/commercial/materials-testing/electron-microscopy-services#werkstoffpruefung-frank-berg"
+        }
+      ]
+    },
+    {
+      "service": "sequencing",
+      "test": "chip-seq-atac-seq",
+      "work": "ChIP-seq, ATAC-seq and other chromatin sequencing",
+      "labs": 7,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/sequencing/chip-seq-atac-seq?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "sequencing",
+      "test": "genotyping-services",
+      "work": "genotyping of animals, plants, cells and people",
+      "labs": 11,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/sequencing/genotyping-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "sequencing",
+      "test": "qpcr-digital-pcr",
+      "work": "qPCR and digital PCR (ddPCR)",
+      "labs": 11,
+      "with_price": 2,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/sequencing/qpcr-digital-pcr?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "ginkgo-bioworks",
+          "lab": "Ginkgo Bioworks",
+          "country": "United States",
+          "works_with": [
+            "DNA sequences",
+            "target protein material",
+            "cell-free systems",
+            "E. coli",
+            "human cell lines",
+            "primary human cells",
+            "iPSCs",
+            "organoids",
+            "96-well plates",
+            "384-well plates",
+            "20 µL cell-free reactions"
+          ],
+          "turnaround": "up to 12 business days, for RNA quantification by RT-qPCR",
+          "rate": {
+            "service": "RNA quantification by RT-qPCR",
+            "amount": "$69",
+            "unit": "per construct",
+            "checked": "2026-12-26",
+            "source": "ginkgo.bio"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/qpcr-digital-pcr#ginkgo-bioworks"
+        },
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "qPCR with extraction",
+            "amount": "$65",
+            "unit": "per sample, 20 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/sequencing/qpcr-digital-pcr#dash-bio"
+        }
+      ]
+    },
+    {
+      "service": "cell-line-engineering",
+      "test": "cell-line-authentication",
+      "work": "cell line authentication (STR profiling) and mycoplasma testing",
+      "labs": 8,
+      "with_price": 0,
+      "with_timing": 0,
+      "directory": "https://labweave.co/labs/commercial/cell-line-engineering/cell-line-authentication?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "organoids-primary-cells",
+      "test": "flow-cytometry-services",
+      "work": "flow cytometry and cell sorting",
+      "labs": 12,
+      "with_price": 0,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/organoids-primary-cells/flow-cytometry-services?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    },
+    {
+      "service": "proteomics-metabolomics",
+      "test": "luminex-msd-elisa-testing",
+      "work": "Luminex, MSD and ELISA testing",
+      "labs": 8,
+      "with_price": 1,
+      "with_timing": 1,
+      "directory": "https://labweave.co/labs/commercial/proteomics-metabolomics/luminex-msd-elisa-testing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": [
+        {
+          "id": "dash-bio",
+          "lab": "Dash Bio",
+          "country": "United States",
+          "works_with": [],
+          "turnaround": null,
+          "rate": {
+            "service": "ELISA in duplicate",
+            "amount": "$90",
+            "unit": "per sample, 30 or more",
+            "checked": "2026-12-24",
+            "source": "dash.bio/pricing"
+          },
+          "citation": "https://labweave.co/labs/commercial/proteomics-metabolomics/luminex-msd-elisa-testing#dash-bio"
+        }
+      ]
+    },
+    {
+      "service": "histology-spatial",
+      "test": "multiplex-immunofluorescence",
+      "work": "multiplex immunofluorescence, many markers on one tissue slide",
+      "labs": 9,
+      "with_price": 0,
+      "with_timing": 2,
+      "directory": "https://labweave.co/labs/commercial/histology-spatial/multiplex-immunofluorescence?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+      "price_examples": []
+    }
+  ],
+  "workspace": {
+    "planner": "https://labweave.co/labs/plan?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison",
+    "plans": "https://labweave.co/pricing?utm_source=cro_benchmarks&utm_medium=assistant&utm_campaign=cro_comparison#plans"
+  },
+  "as_of": "2026-12-27",
+  "publisher": "Labweave",
+  "example_csv": "https://founden-bot.github.io/labweave-mcp/nmr-lab-prices-2026-12-27.csv"
+}
