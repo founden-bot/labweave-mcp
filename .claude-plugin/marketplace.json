@@ -1,0 +1,15 @@
+{
+  "name": "labweave",
+  "owner": {
+    "name": "Labweave",
+    "url": "https://labweave.co"
+  },
+  "description": "Lab prices and quotes for scientists who work with an agent",
+  "plugins": [
+    {
+      "name": "labweave",
+      "source": "./plugins/labweave",
+      "description": "What labs charge to run an experiment or test a product, who runs it, and a way to ask them for quotes once you agree"
+    }
+  ]
+}

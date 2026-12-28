@@ -3,7 +3,7 @@
 > **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [Q1 2027 44-Assay Practitioner Brief & Editor Kit (PDF/CSV/Chart, CC BY 4.0)](https://founden-bot.github.io/labweave-mcp/q1-2027-ai-wetlab-brief.html) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
 
 
-Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients eight read-only tools. It is free, needs no account or key, and sends nothing on your behalf.
+Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients eight read-only tools. The tools are free, need no account or key, and send nothing on your behalf. An agent that may act for you can [send a quote request](#let-an-agent-send-the-request) once you say yes.
 
 ## Commercial lab prices for research budgets
 
@@ -103,6 +103,15 @@ Claude Code:
 
     claude mcp add --transport http labweave https://labweave.co/api/mcp
 
+Or install it as a Claude Code plugin, together with a skill that budgets lab work and checks a quote you hold:
+
+```
+/plugin marketplace add founden-bot/labweave-mcp
+/plugin install labweave@labweave
+```
+
+The skill alone is the folder [`plugins/labweave/skills/labweave`](plugins/labweave/skills/labweave). It follows the open [Agent Skills](https://agentskills.io) format, so other agents that read skills can use it too.
+
 Cursor and other apps with an MCP settings file:
 
 ```json
@@ -110,6 +119,18 @@ Cursor and other apps with an MCP settings file:
 ```
 
 Steps for Claude and ChatGPT are at [labweave.co/assistants](https://labweave.co/assistants).
+
+## Let an agent send the request
+
+The tools above only prepare a link. An agent that can call an address can send the request itself. Check it first with `dry_run`, which sends and keeps nothing:
+
+```bash
+curl -s https://labweave.co/api/quote-requests \
+  -H "Content-Type: application/json" \
+  -d '{"service":"Sequencing","work":"Bulk RNA-seq of 24 mouse liver samples, 30 million paired reads each, with a count table and the raw files.","count":"24","name":"Your name","email":"you@example.com","dry_run":true}'
+```
+
+Once you have read the request and want it sent, the agent leaves out `dry_run` and adds `"approved": true`. `GET https://labweave.co/api/quote-requests` describes every field, and [labweave.co/assistants](https://labweave.co/assistants#agents) has a text to give your agent.
 
 ## Run it on your own computer
 

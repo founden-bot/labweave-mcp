@@ -1,0 +1,29 @@
+{
+  "name": "labweave",
+  "displayName": "Labweave",
+  "version": "1.0.0",
+  "description": "What labs charge to run an experiment or test a product, who runs it, and a way to ask them for quotes once you agree",
+  "author": {
+    "name": "Labweave",
+    "url": "https://labweave.co"
+  },
+  "homepage": "https://labweave.co/assistants",
+  "repository": "https://github.com/founden-bot/labweave-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://labweave.co/legal/privacy",
+  "keywords": [
+    "science",
+    "laboratory",
+    "cro",
+    "core facility",
+    "prices",
+    "quotes",
+    "biotech"
+  ],
+  "mcpServers": {
+    "labweave": {
+      "type": "http",
+      "url": "https://labweave.co/api/mcp"
+    }
+  }
+}
