@@ -1,7 +1,7 @@
 {
   "name": "labweave",
   "displayName": "Labweave",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "What labs charge to run an experiment or test a product, who runs it, and a way to ask them for quotes once you agree",
   "author": {
     "name": "Labweave",
