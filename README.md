@@ -1,5 +1,7 @@
 # Labweave MCP server
 
+[![Labweave MCP server](https://glama.ai/mcp/servers/founden-bot/labweave-mcp/badges/score.svg)](https://glama.ai/mcp/servers/founden-bot/labweave-mcp)
+
 > **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [Q1 2027 44-Assay Practitioner Brief & Editor Kit (PDF/CSV/Chart, CC BY 4.0)](https://founden-bot.github.io/labweave-mcp/q1-2027-ai-wetlab-brief.html) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
 
 
@@ -223,3 +225,8 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 
 - **Q1 2027 306-CRO Directory (Figshare DataCite DOI, CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35496832.v1 ([public dataset](https://figshare.com/articles/dataset/Untitled_Item/35496832))
 - **Q1 2027 306-CRO Transparency Benchmark Article (DEV.to):** https://dev.to/labweave/q1-2027-commercial-biotech-cro-directory-pricing-indications-turnaround-times-and-glpgmpiso-4il2
+
+
+## Inspect & try online
+
+Browse the tool definitions, check the server quality score, or test the remote endpoint online in the [Glama Labweave MCP server listing](https://glama.ai/mcp/servers/founden-bot/labweave-mcp) using [MCP Inspector](https://glama.ai/mcp/inspector).
