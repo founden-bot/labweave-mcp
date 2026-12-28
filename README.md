@@ -9,7 +9,7 @@ Find a lab to run an experiment, from inside an AI assistant. [Labweave](https:/
 
 [Download the pricing data in JSON](https://founden-bot.github.io/labweave-mcp/commercial-lab-prices-2026-12-27.json) · [NMR comparison in CSV](https://founden-bot.github.io/labweave-mcp/nmr-lab-prices-2026-12-27.csv) · [Browse contract labs](https://labweave.co/labs/commercial?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison)
 
-On 27 December 2026 the directory included 306 commercial labs. We found at least one price for 52, turnaround information for 111 and materials or equipment information for 114. These groups overlap. The file groups examples by 14 services and 87 test categories and retains each rate’s billing unit, terms and source where available. Missing prices are unknown.
+As of 28 December 2026 the live directory covers 356 commercial labs (166 US, 157 Europe), with published prices for 61 and stated turnaround times for 115 (the 27 December snapshot below holds 306 labs: 52 priced, 111 timed, 114 with sample/equipment details). These groups overlap. The file groups examples by 14 services and 87 test categories and retains each rate’s billing unit, terms and source where available. Missing prices are unknown.
 
 For example, NuMega Resonance Labs lists routine proton NMR at $53 per sample. Process NMR Associates lists $95 per sample without interpretation. Ask what each rate includes before comparing totals. Use `compare_lab_prices` with `{"kind":"NMR"}` in an MCP client for the current results.
 
@@ -164,7 +164,7 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - Official MCP Registry: `co.labweave/stocks-company-research`
 - Setup guide: [labweave.co/companies/assistant](https://labweave.co/companies/assistant)
 - OpenBB Workspace backend (two apps: Listed Company Research by Theme and Lab Instrument Purchases by Maker): `https://labweave.co/api/openbb`
-- Discovery manifests: [`.well-known/mcp.json`](https://labweave.co/.well-known/mcp.json), [`.well-known/mcp/server-card.json`](https://labweave.co/.well-known/mcp/server-card.json), [`openapi.json`](https://labweave.co/openapi.json)
+- Discovery manifests: [`.well-known/ai-catalog.json`](https://labweave.co/.well-known/ai-catalog.json), [`.well-known/ard.json`](https://labweave.co/.well-known/ard.json), [`.well-known/mcp.json`](https://labweave.co/.well-known/mcp.json), [`.well-known/mcp/server-card.json`](https://labweave.co/.well-known/mcp/server-card.json), [`openapi.json`](https://labweave.co/openapi.json)
 - A2A Agent Card: https://labweave.co/.well-known/agent-card.json
 
 ## Related Labweave open data and registries
@@ -194,10 +194,10 @@ For investors, analysts, and research platforms, Labweave also hosts a separate 
 - **G2 Official Product Profile:** https://www.g2.com/products/labweave
 - **French CIR 2,932 Approved Research Labs (CC BY 4.0):** [Zenodo DOI 10.5281/zenodo.25644399](https://doi.org/10.5281/zenodo.25644399) | [French CIR directory](https://labweave.co/fr/agrement-cir)
 - **awesome-mcp-servers (merged PR #1883):** https://github.com/Sagargupta16/awesome-mcp-servers/pull/1883
-- **Mass Spectrometer Downtime & Service Contract Benchmarks (522 contracts, 66 repairs):** https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost
+- **Mass Spectrometer Downtime & Service Contract Benchmarks (522 contracts, 66 repairs):** https://labweave.co/blog/mass-spectrometer-downtime-and-service-cost | [21-instrument downtime calculator](https://labweave.co/labs/instruments/downtime?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_instruments) | [Benchtop mass spectrometer prices (13 US purchases)](https://labweave.co/labs/instruments/benchtop-mass-spectrometers?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_instruments)
 - **High-Content Screening System Costs (under $200k to $1.25M):** https://labweave.co/blog/high-content-imager-cost
 
-- **AI Experiment Validation Planner (Zenodo Software DOI 10.5281/zenodo.25647998):** https://doi.org/10.5281/zenodo.25647998 | [ELIXIR bio.tools (`labweave_validation_planner`)](https://bio.tools/labweave_validation_planner · [Academic Lab Comparator (`bio.tools/labweave_academic_lab_finder`)](https://bio.tools/labweave_academic_lab_finder)) | [Web planner](https://labweave.co/labs/plan) | [Pro & Lab Team plans](https://labweave.co/pricing#plans)
+- **AI Experiment Validation Planner (Zenodo Software DOI 10.5281/zenodo.25647998):** https://doi.org/10.5281/zenodo.25647998 | [ELIXIR bio.tools (`labweave_validation_planner`)](https://bio.tools/labweave_validation_planner) · [Academic Lab Comparator (`bio.tools/labweave_academic_lab_finder`)](https://bio.tools/labweave_academic_lab_finder) | [Web planner](https://labweave.co/labs/plan) | [Pro & Lab Team plans](https://labweave.co/pricing#plans)
 
 - DEV.to AI Experiment Validation Planner Tutorial: https://dev.to/labweave/from-ai-prediction-to-wet-lab-validation-plan-open-python-cli-colab-notebook-and-keyless-mcp-for-12g0
 - Hashnode AI-Accelerated Wet-Lab Validation Workflow Guide: https://labweave.hashnode.dev/ai-accelerated-wet-lab-validation-workflows-mapping-predictions-to-226-us-eu-cros-core-prices-and-q1-grant-budgets
