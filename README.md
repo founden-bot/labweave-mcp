@@ -227,6 +227,12 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 - **Q1 2027 306-CRO Transparency Benchmark Article (DEV.to):** https://dev.to/labweave/q1-2027-commercial-biotech-cro-directory-pricing-indications-turnaround-times-and-glpgmpiso-4il2
 
 
+## Q1 2027 Lab Instrument Service Contracts & Commercial Materials Analysis
+
+- **US Lab Instrument Service-Contract Benchmarks (3,910 federal awards, 82 instrument classes):** https://labweave.co/labs/instruments/service-contracts?utm_source=github&utm_medium=readme&utm_campaign=service_q1_2027 | [Zenodo DOI 10.5281/zenodo.25740312](https://doi.org/10.5281/zenodo.25740312) | [Offline Excel renewal comparison workbook](https://github.com/founden-bot/lab-instrument-prices/tree/main/renewals) | [DEV.to Q1 2027 renewal guide](https://dev.to/labweave/benchmarking-3910-us-lab-instrument-service-contracts-for-q1-2027-renewals-free-excel-workbook--a99)
+- **US Equipment & Service Quotes (GMI) + Procurement Reports ($190 single instrument / $290 full budget):** [Request a free US service or refurbished quote](https://labweave.co/labs/instruments/quote?utm_source=github&utm_medium=readme&utm_campaign=service_q1_2027#service) | [Equipment budget calculator](https://labweave.co/labs/instruments/budget?utm_source=github&utm_medium=readme&utm_campaign=service_q1_2027) | [Downtime break-even calculator](https://labweave.co/labs/instruments/downtime?utm_source=github&utm_medium=readme&utm_campaign=service_q1_2027)
+- **Commercial Materials Analysis & Testing Labs (46 US/EU labs across 11 modalities: SEM/TEM, XRD, XPS, NMR, DSC/TGA, ICP-MS, E&L):** https://labweave.co/labs/commercial/materials-testing?utm_source=github&utm_medium=readme&utm_campaign=materials_q1_2027 | [Zenodo DOI 10.5281/zenodo.25740388](https://doi.org/10.5281/zenodo.25740388) | [GitHub dataset & offline Excel quote comparison sheet](https://github.com/founden-bot/materials-analysis-labs)
+
 ## Inspect & try online
 
 Browse the tool definitions, check the server quality score, or test the remote endpoint online in the [Glama Labweave MCP server listing](https://glama.ai/mcp/servers/founden-bot/labweave-mcp) using [MCP Inspector](https://glama.ai/mcp/inspector).
