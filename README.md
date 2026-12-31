@@ -2,10 +2,10 @@
 
 [![Labweave MCP server](https://glama.ai/mcp/servers/founden-bot/labweave-mcp/badges/score.svg)](https://glama.ai/mcp/servers/founden-bot/labweave-mcp)
 
-> **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [Q1 2027 44-Assay Practitioner Brief & Editor Kit (PDF/CSV/Chart, CC BY 4.0)](https://founden-bot.github.io/labweave-mcp/q1-2027-ai-wetlab-brief.html) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github) | [Pro ($19/mo) & Lab Team ($59/mo) Word/Excel grant exports](https://labweave.co/pricing?utm_source=github#plans)
+> **Interactive Q1 2027 Wet-Lab Stack & Budget Tools (Labweave):** [4-Sheet Verified Facility & Wet-Lab Shortlist Excel ($29 once, free 3-lab sample)](https://labweave.co/labs/compare/shortlist?utm_source=github) | [140 US/EU Shared Wet-Lab Space Rates](https://labweave.co/labs/space?utm_source=github) | [Interactive Q1 2027 Estimator (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/) | [AI Experiment Validation Planner (free, no account)](https://labweave.co/labs/plan?utm_source=github) | [33 Cost Calculators](https://labweave.co/labs/cost-calculator?utm_source=github)
 
 
-Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients eight read-only tools. The tools are free, need no account or key, and send nothing on your behalf. An agent that may act for you can [send a quote request](#let-an-agent-send-the-request) once you say yes.
+Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients nine read-only tools (including `find_lab_space`). The tools are free, need no account or key, and send nothing on your behalf. An agent that may act for you can [send a quote request](#let-an-agent-send-the-request) once you say yes.
 
 ## Q1 2027 Shared Wet-Lab Bench Space & Verified Facility Shortlist (New)
 
