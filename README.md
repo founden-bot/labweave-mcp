@@ -7,6 +7,16 @@
 
 Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients eight read-only tools. The tools are free, need no account or key, and send nothing on your behalf. An agent that may act for you can [send a quote request](#let-an-agent-send-the-request) once you say yes.
 
+## Q1 2027 Shared Wet-Lab Bench Space & Verified Facility Shortlist (New)
+
+![Q1 2027 Published Monthly Bench Rent Across Top US & EU Biotech Clusters](assets/q1-2027-biotech-wet-lab-bench-rent.png)
+
+- **140 US & European Shared Wet Labs and Biotech Incubators (CC BY 4.0):** [CSV](datasets/us-eu-shared-wet-lab-spaces-2027.csv) · [JSON](datasets/us-eu-shared-wet-lab-spaces-2027.json) · [Live Directory](https://labweave.co/labs/space?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_wet_lab_space)
+  - 46 facilities with published bench, shared bench, or private lab pricing (Boston/Cambridge $750-$3,800/mo, Bay Area $500-$1,600/mo, San Diego $1,246-$1,800/mo, London GBP 2,000/mo, Amsterdam EUR 785-875/mo), 45 verified BSL-2/CL2 spaces, and 3 free 6-month residency programs (LabCentral 700 Main Street, Stevenage Bioscience Catalyst Lab Hotel, CoLab Discovery Park).
+  - Query live via the keyless `/api/mcp` tool `find_lab_space` (filter by `city` or cluster, `biosafety` BSL-1/BSL-2, `max_bench_price`, `currency`, and `equipment`).
+- **Verified Facility Shortlist (.xlsx, $29 one-time, free 3-lab Core + CRO Excel sample):** [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_wet_lab_space)
+  - Compare 966 US and European university core facilities and commercial CROs across 44 external assays (RNA-seq, cryo-EM, NMR, proteomics, custom antibodies, kinase profiling, histology, and more) in a 3-sheet procurement workbook (ranked facility shortlist, published rate lines, and 14-point pre-PO checklist).
+
 ## Commercial lab prices for research budgets
 
 [Download the pricing data in JSON](https://founden-bot.github.io/labweave-mcp/commercial-lab-prices-2026-12-27.json) · [NMR comparison in CSV](https://founden-bot.github.io/labweave-mcp/nmr-lab-prices-2026-12-27.csv) · [Browse contract labs](https://labweave.co/labs/commercial?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison)
