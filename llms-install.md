@@ -1,10 +1,8 @@
-# Installing Labweave MCP in Cline
+# Installing Labweave MCP in Cline, Claude, and Cursor
 
 Labweave provides two free, hosted, keyless Streamable HTTP MCP servers. No API key, account, or local build is required.
 
-## 1. Add the servers to Cline MCP settings
-
-Open Cline's `cline_mcp_settings.json` and add one or both entries under `mcpServers`:
+## 1. Add the servers to Cline (`cline_mcp_settings.json`), Claude, or Cursor
 
 ```json
 {
@@ -14,11 +12,15 @@ Open Cline's `cline_mcp_settings.json` and add one or both entries under `mcpSer
       "type": "streamableHttp",
       "disabled": false,
       "autoApprove": [
-        "find_labs",
+        "find_lab_space",
         "find_commercial_labs",
         "compare_lab_prices",
-        "find_instrument_prices",
-        "prepare_quote_request"
+        "look_up_test_prices",
+        "look_up_instrument_prices",
+        "find_research_groups",
+        "list_validation_requests",
+        "prepare_quote_request",
+        "prepare_test_request"
       ]
     },
     "labweave-companies": {
@@ -32,8 +34,6 @@ Open Cline's `cline_mcp_settings.json` and add one or both entries under `mcpSer
 
 ## 2. Verify the connection
 
-Send a JSON-RPC `tools/list` request to verify live tools:
-
 ```bash
 curl -s -X POST https://labweave.co/api/mcp \
   -H "Content-Type: application/json" \
@@ -41,16 +41,18 @@ curl -s -X POST https://labweave.co/api/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
 ```
 
-## 3. Available tools
+## 3. Available tools on `https://labweave.co/api/mcp`
 
-- `find_labs`: Search US and European academic core facilities and research labs by experiment, technique, or region.
-- `find_commercial_labs`: Compare 356 commercial biotech CROs across 14 service areas with published prices, turnaround times, accepted samples, and GLP/GMP/ISO standards.
-- `compare_lab_prices`: Compare published external academic and commercial rates across 44+ wet-lab assays and 125+ core facility market benchmarks.
-- `find_instrument_prices`: Look up real US federal and European public purchase prices and service contract benchmarks across 10,293 lab instrument records.
-- `prepare_quote_request`: Generate a structured, prefilled Labweave commercial lab quote link (nothing is sent until the researcher reviews and submits).
+- `find_lab_space`: Filter 140 verified US and European shared wet labs and biotech incubators by city/cluster (Boston/Cambridge, Bay Area, San Diego, London/Oxford, Leiden/Amsterdam), biosafety level (`BSL-1` / `BSL-2`), max monthly bench price, currency, and included equipment.
+- `find_commercial_labs`: Search 356 US and European commercial CROs by service area, location, turnaround time, and quality standards.
+- `compare_lab_prices`: Compare published external prices across 966 US and European university core facilities and commercial CROs for 44 assays (RNA-seq, cryo-EM, NMR, proteomics, antibodies, histology, and more), with links to the free 3-lab Excel sample and $29 Verified Facility Shortlist workbook (`https://labweave.co/labs/compare/shortlist`).
+- `look_up_test_prices`: Look up published lab testing prices for food, supplements, materials, water, soil, and consumer products.
+- `look_up_instrument_prices`: Benchmark new and refurbished laboratory instrument prices across 10,295 public purchase records.
+- `find_research_groups`: Find academic labs, PIs, and institutions by research topic or method for collaborations.
+- `list_validation_requests`: Browse published computational findings seeking wet-lab validation.
+- `prepare_quote_request` & `prepare_test_request`: Generate a prefilled `labweave.co` quote form link without sending anything automatically.
 
-## Documentation & Discovery
+## 4. Open datasets (CC BY 4.0)
 
-- Documentation: https://labweave.co/assistants
-- OpenAPI 3.1: https://labweave.co/openapi.json
-- MCP Server Card: https://labweave.co/.well-known/mcp/server-card.json
+- **140 US & EU Shared Wet Labs & Biotech Incubators (2027):** https://doi.org/10.5281/zenodo.25825373
+- **Live directory & $29 Verified Facility Shortlist (.xlsx):** https://labweave.co/labs/space and https://labweave.co/labs/compare/shortlist
