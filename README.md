@@ -246,3 +246,7 @@ Self-serve Pro ($19/mo) and Lab Team ($59/mo) plans at [labweave.co/pricing](htt
 ## Inspect & try online
 
 Browse the tool definitions, check the server quality score, or test the remote endpoint online in the [Glama Labweave MCP server listing](https://glama.ai/mcp/servers/founden-bot/labweave-mcp) using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## Open Academic Applicant Datasets (Jan 2027)
+
+- **US NSF-Funded Research Groups (2028+) & Summer 2027 NSF REU Deadlines**: 10,074 active NSF-funded US principal investigators across 18 fields (`labweave.co/labs/join/nsf-grants`) and 199 verified Summer 2027 NSF REU programs (`labweave.co/labs/join/reu`), mirrored in [founden-bot/us-scientist-salaries](https://github.com/founden-bot/us-scientist-salaries).
