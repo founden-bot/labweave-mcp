@@ -250,3 +250,11 @@ Browse the tool definitions, check the server quality score, or test the remote 
 ## Open Academic Applicant Datasets (Jan 2027)
 
 - **US NSF-Funded Research Groups (2028+) & Summer 2027 NSF REU Deadlines**: 10,074 active NSF-funded US principal investigators across 18 fields (`labweave.co/labs/join/nsf-grants`) and 199 verified Summer 2027 NSF REU programs (`labweave.co/labs/join/reu`), mirrored in [founden-bot/us-scientist-salaries](https://github.com/founden-bot/us-scientist-salaries).
+
+### Summer 2027 NSF REU Deadlines & 10,074 US NSF-Funded Groups (2028+)
+- **Interactive HTML Guide (GitHub Pages):** https://founden-bot.github.io/labweave-mcp/summer-2027-nsf-reu-deadlines.html
+- **Live Search & .ics Calendar:** https://labweave.co/labs/join/reu and https://labweave.co/labs/join/nsf-grants
+- **Live 7-Sheet Excel Preview & Free Sample:** https://labweave.co/labs/join/tracker
+- **Kaggle Public CC BY 4.0 Dataset:** https://www.kaggle.com/datasets/deborahrobertson/summer-2027-nsf-reu-deadlines-and-10074-nsf-labs
+- **ELIXIR bio.tools Entry:** https://bio.tools/labweave_reu_nsf_groups
+- **Figshare Archival DOI (CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35536414
