@@ -272,3 +272,10 @@ Browse the tool definitions, check the server quality score, or test the remote 
 - **Kaggle Public CC BY 4.0 Dataset:** https://www.kaggle.com/datasets/deborahrobertson/summer-2027-nsf-reu-deadlines-and-10074-nsf-labs
 - **ELIXIR bio.tools Entry:** https://bio.tools/labweave_reu_nsf_groups
 - **Figshare Archival DOI (CC BY 4.0):** https://doi.org/10.6084/m9.figshare.35536414
+## Verified Registry Listings & Open-Data Mirrors (January 2027)
+
+- **Summer 2027 NSF REU Deadlines (199 Verified Programs) & 10,074 Active NSF-Funded US Labs (GitHub Pages + Dataset JSON-LD):** https://founden-bot.github.io/paid-summer-research-2027/
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/co.labweave.labweave
+- **IP402 Agent Registry:** https://registry.ip402.xyz/agents/agt_7c4ec43e-c123-4e21-9cca-2182b23c3e86
+- **MCPServers.org:** https://mcpservers.org/servers/labweave-co-assistants
+- **Permanent Academic DOIs (CC BY 4.0):** Zenodo [`10.5281/zenodo.25886585`](https://doi.org/10.5281/zenodo.25886585) | Figshare [`10.6084/m9.figshare.35536414`](https://doi.org/10.6084/m9.figshare.35536414)
