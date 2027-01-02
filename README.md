@@ -1,4 +1,6 @@
 # Labweave MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-labweave-mcp-1308fabc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-labweave-mcp-1308fabc)
+
 
 [![Labweave MCP server](https://glama.ai/mcp/servers/founden-bot/labweave-mcp/badges/score.svg)](https://glama.ai/mcp/servers/founden-bot/labweave-mcp)
 
