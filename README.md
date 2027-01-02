@@ -17,6 +17,20 @@ Find a lab to run an experiment, from inside an AI assistant. [Labweave](https:/
 - **Verified Facility Shortlist (.xlsx, $29 one-time, free 3-lab Core + CRO Excel sample):** [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_wet_lab_space)
   - Compare 966 US and European university core facilities and commercial CROs across 44 external assays (RNA-seq, cryo-EM, NMR, proteomics, custom antibodies, kinase profiling, histology, and more) in a 3-sheet procurement workbook (ranked facility shortlist, published rate lines, and 14-point pre-PO checklist).
 
+## US research labs (10,074 NSF groups 2028+), Summer 2027 REUs & fellowships MCP
+
+Connect Claude, ChatGPT, or any MCP client to **`https://labweave.co/api/mcp/join`** (free, read-only, no API key or account) to search academic US research labs by PI name or topic:
+
+- **`search_us_funded_labs`**: Search **10,074 US university research groups** holding active NSF grants through **2028+** across 18 STEM fields by PI name, topic, university, US state, field, or trainee level (`postdoc` / `phd`).
+- **`find_summer_reu_programs`**: Search **199 primary-source verified Summer 2027 NSF REU Sites** (145 with upcoming 2027 closing dates) and paid Summer 2027 programs by closing month (`01`/`02`/`03`), field, state, stipend, housing, or eligibility beyond US citizens.
+- **`find_postdoc_fellowships`**: Search upcoming **2027 postdoctoral fellowships** (Branco Weiss Jan 15, EMBO Jan 22, Jane Coffin Childs Feb 1, SNSF Feb 2, Damon Runyon Mar 15) with host rules and eligibility windows.
+- **`look_up_us_scientist_pay`**: Look up US university, institute, and biotech postdoc and scientist salaries from Department of Labor wage filings plus the NIH postdoc scale.
+
+No MCP client? Query the same records directly over plain keyless JSON:
+- `https://labweave.co/api/labs/join/search?q=evolution&state=CA&who=postdoc`
+- `https://labweave.co/labs/join/reu/programs.json` (all 199 Summer 2027 NSF REUs, CC BY 4.0)
+- Browse interactively: [Summer 2027 REU Deadlines](https://labweave.co/labs/join/reu?utm_source=github&utm_medium=readme&utm_campaign=us_labs_mcp) · [10,074 NSF-Funded US Groups](https://labweave.co/labs/join/nsf-grants?utm_source=github&utm_medium=readme&utm_campaign=us_labs_mcp) · [AI Assistant Setup](https://labweave.co/labs/join/assistant?utm_source=github&utm_medium=readme&utm_campaign=us_labs_mcp) · [7-Sheet Excel Application Tracker](https://labweave.co/labs/join/tracker?utm_source=github&utm_medium=readme&utm_campaign=us_labs_mcp)
+
 ## Commercial lab prices for research budgets
 
 [Download the pricing data in JSON](https://founden-bot.github.io/labweave-mcp/commercial-lab-prices-2026-12-27.json) · [NMR comparison in CSV](https://founden-bot.github.io/labweave-mcp/nmr-lab-prices-2026-12-27.csv) · [Browse contract labs](https://labweave.co/labs/commercial?utm_source=github&utm_medium=readme&utm_campaign=cro_comparison)
