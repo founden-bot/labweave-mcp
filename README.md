@@ -279,3 +279,7 @@ Browse the tool definitions, check the server quality score, or test the remote 
 - **IP402 Agent Registry:** https://registry.ip402.xyz/agents/agt_7c4ec43e-c123-4e21-9cca-2182b23c3e86
 - **MCPServers.org:** https://mcpservers.org/servers/labweave-co-assistants
 - **Permanent Academic DOIs (CC BY 4.0):** Zenodo [`10.5281/zenodo.25886585`](https://doi.org/10.5281/zenodo.25886585) | Figshare [`10.6084/m9.figshare.35536414`](https://doi.org/10.6084/m9.figshare.35536414)
+
+### Open Data Mirrors & Listings (CC BY 4.0)
+- Internet Archive permanent dataset (199 Summer 2027 NSF REUs + 10,074 active US NSF labs + .ics calendar): https://archive.org/details/labweave-summer-2027-nsf-reu-deadlines-and-10074-us-nsf-labs
+- Uneed directory listing: https://www.uneed.best/tool/labweave-us-research-labs-2027-reu-directory
