@@ -283,3 +283,8 @@ Browse the tool definitions, check the server quality score, or test the remote 
 ### Open Data Mirrors & Listings (CC BY 4.0)
 - Internet Archive permanent dataset (199 Summer 2027 NSF REUs + 10,074 active US NSF labs + .ics calendar): https://archive.org/details/labweave-summer-2027-nsf-reu-deadlines-and-10074-us-nsf-labs
 - Uneed directory listing: https://www.uneed.best/tool/labweave-us-research-labs-2027-reu-directory
+
+## 2027 Postdoctoral Fellowships & US Postdoc Pay Scales (CC BY 4.0)
+- **Open dataset, CSV & .ics calendar (12 verified 2027 US/EU fellowships + 17 institutional US postdoc pay scales):** https://founden-bot.github.io/postdoc-fellowships-2027/ (Zenodo DOI: https://doi.org/10.5281/zenodo.25891750)
+- **Interactive fellowship & host-lab matcher:** https://labweave.co/labs/join/fellowships
+- **Verify 472 active 2028+ NIH/NSF funded US postdoc labs:** https://labweave.co/labs/join/funded-us-labs
