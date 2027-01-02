@@ -7,6 +7,13 @@
 
 Find a lab to run an experiment, from inside an AI assistant. [Labweave](https://labweave.co) connects research teams with contract labs, core facilities and research groups in the United States, Europe and elsewhere. This server gives Claude, ChatGPT, Cursor and other [Model Context Protocol](https://modelcontextprotocol.io) clients nine read-only tools (including `find_lab_space`). The tools are free, need no account or key, and send nothing on your behalf. An agent that may act for you can [send a quote request](#let-an-agent-send-the-request) once you say yes.
 
+
+## Q1 2027 Interactive Google Colab Notebooks & Zenodo DOIs
+
+- **Q1 2027 Biotech Lab Rates, CRO Assays & Federal LIMS Benchmark (503 cores, 210 LIMS awards):** [Open in Google Colab](https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb) | [Zenodo DOI 10.5281/zenodo.25897408](https://doi.org/10.5281/zenodo.25897408) | [Live Shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_colab)
+- **2027 Postdoc Fellowships (12 Rounds) & Published US Postdoc Pay Scales (4,696 DOL filings):** [Open in Google Colab](https://colab.research.google.com/github/founden-bot/us-scientist-salaries/blob/main/notebooks/2027_Postdoc_Fellowships_and_US_Pay_Scales.ipynb) | [Zenodo DOI 10.5281/zenodo.25891750](https://doi.org/10.5281/zenodo.25891750) | [Live Fellowship Tracker](https://labweave.co/labs/join/fellowships?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_colab)
+- **Keyless MCP Directory Mirrors:** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=co.labweave) | [Glama (`us-research-labs`)](https://glama.ai/mcp/connectors/co.labweave/us-research-labs) | [Agent Nexus (`us-research-labs`)](https://agentnexus.app/registry/labweave-us-research-labs-reus-fellowships-mcp)
+
 ## Q1 2027 Shared Wet-Lab Bench Space & Verified Facility Shortlist (New)
 
 ![Q1 2027 Published Monthly Bench Rent Across Top US & EU Biotech Clusters](assets/q1-2027-biotech-wet-lab-bench-rent.png)
